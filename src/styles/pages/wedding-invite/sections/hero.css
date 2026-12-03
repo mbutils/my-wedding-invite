@@ -47,6 +47,8 @@
     flex-direction: column;
     align-items: center;
     z-index: 0;
+    pointer-events: auto;
+    touch-action: pan-y;
 }
 
 .hero-name .heading {
@@ -87,6 +89,8 @@
     font-size: 10vw;
     padding: 0 16%;
     z-index: 1;
+    pointer-events: auto;
+    touch-action: pan-y;
 }
 .hero-title .name {
     width: 30%;
