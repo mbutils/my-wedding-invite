@@ -1,0 +1,113 @@
+.section-hero {
+    position: relative;
+    min-height: 100vh;
+    padding-bottom: 6vh;
+}
+
+.section-hero .bg-img .bg-date {
+    position: absolute;
+    left: 2%;
+    top: 1%;
+}
+.section-hero .bg-img .bg-date * {
+    color: var(--wi-color-background);
+    font-size: 4vw;
+}
+.section-hero .bg-quote {
+    position: absolute;
+    right: 0;
+    bottom: 35%;
+    writing-mode: vertical-rl;
+    font-size: 4.2vw;
+    transform: rotate(180deg);
+    letter-spacing: 1.5vh;
+    color: var(--wi-color-background);
+}
+.section-hero .bg-img .bg-date .bg-date--date {
+    font-size: 5vw;
+    position: absolute;
+    top: 60%;
+}
+.section-hero .bg-img img {
+    width: 100%;
+    z-index: -1;
+}
+
+.section-hero .hero-name {
+    background-color: var(--wi-color-background);
+    border-radius: 50%;
+    width: 80%;
+    height: 40%;
+    position: absolute;
+    left: 50%;
+    bottom: -22%;
+    transform: translate(-50%, -50%);
+    color: var(--wi-color-heading);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 0;
+}
+
+.hero-name .heading {
+    font-size: 8vw;
+    padding-top: 6%;
+    height: 20%;
+    display: flex;
+    align-items: end;
+    position: relative;
+}
+.hero-name .heading .heading-0 {
+    height: 100%;
+    text-align: start;
+    font-size: 6vw;
+    margin-right: 1%;
+}
+.hero-name .heading .heading-1 {
+    margin-right: 6%;
+}
+.hero-name .heading .heading-2 {
+    margin-right: 6%;
+}
+
+.hero-name .date {
+    font-size: 4vw;
+    display: flex;
+}
+.hero-name .date * {
+    margin-right: 1vw;
+}
+
+.hero-title {
+    position: absolute;
+    bottom: 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10vw;
+    padding: 0 16%;
+    z-index: 1;
+}
+.hero-title .name {
+    width: 30%;
+    font-size: 12vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--wi-color-heading);
+}
+
+
+.hero-invite-title {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9vw;
+    color: var(--wi-color-text);
+}
+.hero-invite-title .invite-title {
+    margin: 0 5vw;
+}

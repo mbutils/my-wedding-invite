@@ -34,6 +34,15 @@ const GuestListService = {
         return data.length > 0 ? data[0] : null;
     },
 
+    async getByLink(link) {
+        const { data, error } = await supabase.rpc('get_guest_by_link', {
+            p_link: link,
+        });
+        
+        if (error) throw error;
+        return data;
+    },
+
     async insertGuest(req) {
         const { data, error } = await supabase
             .from('guest')
@@ -50,6 +59,15 @@ const GuestListService = {
             .select();
         
         if (error) throw error;
+    },
+
+    async updateLink() {
+        const { data, error } = await supabase.rpc('reset_guest_link', {
+            p_guest_id: guestId,
+        });
+        
+        if (error) throw error;
+        return data;
     },
 
     async updateInvited(guestId, isInvited) {

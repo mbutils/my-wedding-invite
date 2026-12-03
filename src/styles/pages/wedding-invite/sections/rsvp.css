@@ -1,0 +1,149 @@
+.section-rsvp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--wi-color-text);
+    margin-top: 8vh;
+}
+.section-rsvp .bg-img {
+    position: relative;
+    overflow: hidden;
+}
+.section-rsvp .bg-img img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.section-rsvp .bg-img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent 30%,
+        var(--wi-color-background) 100%
+    );
+    pointer-events: none;
+}
+
+.section-rsvp .rsvp-title {
+    position: relative;
+    text-align: center;
+}
+.section-rsvp .rsvp-title .img-title {
+    width: 100%;
+    font-size: 4.5vw;
+    position: absolute;
+    bottom: -10%;
+    color: var(--wi-color-heading);
+}
+
+
+.section-rsvp .rsvp-content {
+    background-color: var(--wi-color-accent);
+    border-radius: 4vw;
+    padding: 2vh 6vw;
+    margin-top: 6vh;
+}
+.rsvp-content .title {
+    text-align: center;
+    padding: 0;
+    font-size: 5vw;
+    margin-bottom: 0;
+    padding-top: 2vh;
+    color: var(--wi-color-heading);
+}
+.rsvp-content .rsvp-group {
+    margin-top: 1vh;
+}
+.rsvp-content .rsvp-group .label {
+    margin-bottom: 0.4vh;
+    font-weight: 600;
+}
+.rsvp-content .rsvp-btn {
+    margin-top: 2vh;
+    text-align: center;
+}
+.rsvp-content .rsvp-btn .ant-btn {
+    width: 100%;
+    background-color: var(--wi-color-button);
+    text-transform: uppercase;
+}
+.rsvp-content .rsvp-btn .ant-btn:hover {
+    background-color: var(--wi-color-button);
+}
+
+.rsvp-content .rsvp-group .ant-input,
+.rsvp-content .rsvp-group .ant-input-number-input,
+.rsvp-content .rsvp-group .ant-input-number-action {
+    background-color: var(--wi-color-background);
+}
+
+
+.rsvp-content .rsvp-group .ant-radio-wrapper {
+    border-radius: 2vw;
+    margin-right: 0;
+    padding: 0.6vh 2vw;
+    color: var(--wi-color-heading);
+    background-color: var(--wi-color-background);
+}
+.rsvp-content .rsvp-group .ant-radio-wrapper-checked {
+    background-color: var(--wi-color-button);
+    color: var(--wi-color-surface);
+}
+
+
+.section-rsvp .gift-content {
+    border-radius: 2vw;
+    width: 50%;
+    margin-top: 5vh;
+    padding: 1vh 0vw;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--wi-color-button);
+    color: var(--wi-color-surface);
+    cursor: pointer;
+}
+.gift-content .gift-icon img {
+    width: 30%;
+}
+.gift-content .gift-icon  {
+  animation: gift-attention 2s ease-in-out infinite;
+  transform-origin: center bottom;
+  margin-bottom: 2vh;
+}
+
+@keyframes gift-attention {
+  0%, 65%, 100% { transform: rotate(0deg) scale(1); }
+  68% { transform: rotate(-15deg) scale(1.05); }
+  72% { transform: rotate(15deg) scale(1.05); }
+  76% { transform: rotate(-12deg); }
+  80% { transform: rotate(12deg); }
+  84% { transform: rotate(-5deg); }
+  88% { transform: rotate(5deg); }
+  92% { transform: rotate(0deg) scale(1); }
+}
+
+
+.section-rsvp .thank-content {
+    text-align: center;
+    padding-bottom: 10vh;
+    margin-top: 10vh;
+}
+
+.thank-content .thank-img img {
+    width: 100%;
+}
+
+.thank-content .thank-title {
+    margin-top: 4vh;
+    font-size: 6vw;
+}
+.thank-content .thank-msg {
+    padding: 2vh 5vw;
+    font-size: 9vw;
+    line-height: 3.5vh;
+}

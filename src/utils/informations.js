@@ -1,20 +1,23 @@
 export const Informations = {
     Groom: {
-        event: "Lễ thành hôn",
-        name: { title: "Chú rể", fullName: "Phan Quốc Huy", img: "/imgs/couple/IMG_5065.jpeg" },
+        event: "Lễ Thành Hôn",
+        name: { title: "Chú rể", fullName: "Quốc Huy", img: "/imgs/prewedding/DSC_9764.JPEG" },
         logo: "H",
         family: {
             title: "Nhà trai",
             father: "Phan Quốc Bẩy",
-            mother: "Nguyễn Thị Xuân Hiên"
+            mother: "Nguyễn Thị Xuân Hiên",
+            address: "Xóm 9, Xã Xuân Hồng, Tỉnh Ninh Bình",
+            address2: "Xã Xuân Hồng, Tỉnh Ninh Bình",
+            location: "https://maps.app.goo.gl/do9c5376a34nqVFi6?g_st=ic",
         },
         weddingTime: {
-            at: "09:00",
-            on: "Thứ Bảy",
-            day: "26",
+            at: "10:00",
+            on: "Chủ nhật",
+            day: "27",
             month: "12",
             year: "2026",
-            lunar: "18 tháng 11 năm Bính Ngọ",
+            lunar: "19 tháng 11 năm Bính Ngọ",
         },
         timeline: [
             { time: "08:00 AM", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },
@@ -26,21 +29,24 @@ export const Informations = {
 
     // --------------------------------------------------
     Bride: {
-        event: "Lễ vu quy",
-        name: { title: "Cô dâu", fullName: "Phan Thị Lan", img: "/imgs/couple/IMG_5064.jpeg" },
+        event: "Lễ Vu Quy",
+        name: { title: "Cô dâu", fullName: "Phan Lan", img: "/imgs/prewedding/20231227_220314960_iOS.jpg" },
         logo: "L",
         family: {
             title: "Nhà gái",
             father: "Phan Văn Đông",
-            mother: "Vũ Thị Mai"
+            mother: "Vũ Thị Mai",
+            address: "Xóm 18, Xã Xuân Hồng, Tỉnh Ninh Bình",
+            address2: "Xã Xuân Hồng, Tỉnh Ninh Bình",
+            location: "https://maps.app.goo.gl/UUM91AoJvxYxDbgM9?g_st=ic",
         },
         weddingTime: {
-            at: "09:00",
-            on: "Thứ Bảy",
-            day: "26",
+            at: "10:00",
+            on: "Chủ nhật",
+            day: "27",
             month: "12",
             year: "2026",
-            lunar: "18 tháng 11 năm Bính Ngọ",
+            lunar: "19 tháng 11 năm Bính Ngọ",
         },
         timeline: [
             { time: "08:00 AM", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },

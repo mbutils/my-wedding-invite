@@ -1,0 +1,48 @@
+.qr-modal .ant-modal-container {
+    background-color: var(--wi-color-surface);
+}
+
+.qr-modal .qr-img {
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+.qr-modal .qr-img img {
+    width: 80%;
+}
+.qr-img .download-btn {
+    position: absolute;
+    bottom: 0%;
+    right: -2%;
+    font-size: 7vw;
+    color: var(--wi-color-button);
+}
+
+.qr-modal .choose-qr {
+    margin-top: 3vh;
+    text-align: center;
+    color: var(--wi-color-heading);
+}
+.qr-modal .choose-qr .label {
+    margin-right: 5vw;
+}
+
+.qr-modal .choose-qr .ant-radio-wrapper {
+    border-radius: 2vw;
+    margin-right: 0;
+    padding: 0.6vh 2vw;
+    color: var(--wi-color-heading);
+}
+.qr-modal .choose-qr .ant-radio-wrapper-checked {
+    background-color: var(--wi-color-detail);
+    color: var(--wi-color-heading);
+}
+
+
+.qr-modal .ant-modal-footer .ant-btn {
+    width: 100%;
+    background-color: var(--wi-color-button);
+}
+.qr-modal .ant-modal-footer .ant-btn:hover {
+    background-color: var(--wi-color-button);
+}

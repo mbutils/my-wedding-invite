@@ -1,0 +1,15 @@
+@import url('./themes.css');
+
+.wedding-invite-page {
+    background-color: var(--wi-color-background);
+    /* width: 100%;
+    min-height: 100vh; */
+    /* position: relative; */
+    /* z-index: -99; */
+    overflow-x: hidden;
+}
+
+.wedding-invite-page .section-wrapper {
+    /* width: 100%; */
+    /* border-bottom: 1px solid #000000; */
+}

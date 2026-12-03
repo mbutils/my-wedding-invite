@@ -1,0 +1,151 @@
+.section-invitation {
+    position: relative;
+    color: var(--wi-color-text);
+    background-color: var(--wi-color-primary);
+    padding-bottom: 3vh;
+}
+
+.section-invitation .invite-guest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6vh;
+}
+.invite-guest .attend {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 3.5vw;
+    margin-top: 4%;
+}
+.invite-guest .welcome {
+    font-size: 6vw;
+}
+.invite-guest .guest-name {
+    font-size: 5.5vw;
+    text-align: center;
+    width: 90%;
+    border-bottom: 0.01vh dashed var(--wi-color-border);
+    color: var(--wi-color-heading);
+}
+
+.section-invitation .family-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+}
+.family-info .family {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.family-info .family .address-family {
+    font-size: 3vw;
+}
+
+
+.section-invitation .greeting {
+    text-align: center;
+    margin-top: 4vh;
+}
+
+.section-invitation .greeting .couple-images div {
+    font-size: 7vw;
+    line-height: 4vh;
+    color: var(--wi-color-heading);
+}
+.section-invitation .greeting .couple-images .name-1 {
+    position: absolute;
+    top: 16%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+}
+.section-invitation .greeting .couple-images .name-2 {
+    position: absolute;
+    bottom: 5%;
+    right: -15%;
+    transform: translate(-50%, -50%);
+}
+.section-invitation .greeting .couple-images .title {
+    font-size: 7vw;
+    color: var(--wi-color-border);
+}
+
+.section-invitation .greeting .couple-images {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding-top: 4vh;
+    height: 55vh;
+    font-size: 5vw;
+}
+.greeting .couple-images .polaroid-img {
+    position: absolute;
+    width: 48vw;
+}
+.greeting .couple-images .polaroid-img.polaroid-1 {
+    left: -1%;
+    top: 45%;
+    transform: rotate(-6deg);
+}
+.greeting .couple-images .polaroid-img.polaroid-2 {
+    right: 1%;
+    transform: rotate(8deg);
+}
+
+.section-invitation .film-strip {
+    margin: 6vh 0;
+}
+
+
+.section-invitation .wedding-program {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4%;
+}
+
+.wedding-program .address {
+    font-size: 10vw;
+}
+.wedding-program .family-address {
+    color: var(--wi-color-button);
+    font-size: 3.5vw;
+}
+.wedding-program .navi-btn {
+    background-color: var(--wi-color-button);
+    text-transform: uppercase;
+}
+.wedding-program .navi-btn.ant-btn:hover,
+.wedding-program .navi-btn.ant-btn:active {
+    background-color: var(--wi-color-button);
+}
+
+.wedding-program .program-time {
+    display: flex;
+    justify-content: center;
+    line-height: 3vh;
+    text-transform: uppercase;
+    margin-top: 8%;
+    width: 100%;
+}
+.program-time .title {
+    text-align: center;
+    font-size: 3.5vw;
+}
+.program-time .value {
+    display: flex;
+    align-items: center;
+    font-size: 9vw;
+}
+.program-time .separator {
+    padding: 0 3%;
+    font-size: 9vw;
+    padding-top: 1%;
+}
+
+.wedding-program .lunar-time {
+    text-align: center;
+    color: var(--wi-color-border);
+    font-size: 3.5vw;
+}

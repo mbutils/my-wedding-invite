@@ -1,0 +1,58 @@
+/* Theme default */
+:root {
+    /* Primary colors */
+    --wi-color-primary: #DCE5D8;        /* Màu chủ đạo */
+    --wi-color-background: #F8F5EE;     /* Màu nền chính */
+    --wi-color-accent: #D9C4A5;         /* Màu nhấn */
+
+    /* Text and interactive elements */
+    --wi-color-text: #586B5A;           /* Màu chữ chính */
+    --wi-color-heading: #3F5143;        /* Nền phụ */
+    --wi-color-button: #586B5A;         /* Chi tiết trang trí */
+
+    /* Supporting colors */
+    --wi-color-surface: #EDF1E9;        /* Chữ phụ, đường viền */
+    --wi-color-detail: #B7C6B2;         /* Nút bấm, tiêu đề */
+    --wi-color-border: #A59B8B;         /* Màu chủ đạo */
+}
+
+[data-theme="sage-and-ivory"] {
+    /* Primary colors */
+    --wi-color-primary: #DCE5D8;        /* Màu chủ đạo */
+    --wi-color-background: #FAF7F0;     /* Màu nền chính */
+    --wi-color-accent: #D9C4A5;         /* Màu nhấn */
+
+    /* Text and interactive elements */
+    --wi-color-text: #586B5A;           /* Màu chữ chính */
+    --wi-color-heading: #3F5143;        /* Nền phụ */
+    --wi-color-button: #586B5A;         /* Chi tiết trang trí */
+
+    /* Supporting colors */
+    --wi-color-surface: #EDF1E9;        /* Chữ phụ, đường viền */
+    --wi-color-detail: #B7C6B2;         /* Nút bấm, tiêu đề */
+    --wi-color-border: #A59B8B;         /* Màu chủ đạo */
+}
+
+[data-theme="dusty-rose-and-ivory"] {
+    --wi-color-primary: #EAD8D5;
+    --wi-color-background: #FBF6F0;
+    --wi-color-accent: #D7C2A6;
+    --wi-color-text: #795F60;
+    --wi-color-heading: #684C50;
+    --wi-color-surface: #F3E7E4;
+    --wi-color-detail: #B99B9D;
+    --wi-color-border: #A99A8B;
+    --wi-color-button: #684C50;
+}
+
+[data-theme="powder-blue"] {
+    --wi-color-primary: #DCE8F1;
+    --wi-color-background: #FAF7F0;
+    --wi-color-accent: #D8C6B4;
+    --wi-color-text: #536B80;
+    --wi-color-heading: #344B60;
+    --wi-color-surface: #EDF3F7;
+    --wi-color-detail: #B5C9D9;
+    --wi-color-border: #938D85;
+    --wi-color-button: #344B60;
+}

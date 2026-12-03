@@ -1,0 +1,91 @@
+.section-story {
+    min-height: 90vh;
+}
+
+.section-story .story-1 {
+    position: relative;
+}
+
+.story-1 .bg-img-story-1 img {
+    width: 100%;
+}
+.story-1 .img-story-1 img {
+    width: 48%;
+    position: absolute;
+    left: 2%;
+    top: 3%;
+}
+.story-1 .img-story-2 img {
+    width: 46%;
+    position: absolute;
+    left: 52%;
+    top: 3%;
+}
+.story-1 .img-story-3 img {
+    width: 46%;
+    position: absolute;
+    left: 52%;
+    top: 25%;
+}
+.story-1 .story-txt-1 {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    font-size: 7vw;
+    transform: translate(-50%, -50%);
+    color: var(--wi-color-surface);
+    width: 100%;
+    text-align: center;
+}
+
+.story-txt-2 {
+    margin-top: 5vh;
+    padding-left: 7vw;
+    width: 100%;
+    font-size: 6vw;
+    color: var(--wi-color-text);
+}
+.story-txt-2 .part-2 {
+    padding-left: 15vw;
+}
+
+.story-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vh;
+}
+.story-2 img {
+    width: 100%;
+}
+.story-2 .img-story-2-1 {
+    width: 55vw;
+    margin-right: 1vw;
+}
+.story-2 .img-story-2-2,
+.story-2 .img-story-2-3 {
+    width: 42vw;
+    margin-bottom: 0.5vh;
+}
+
+
+.story-3,
+.story-4 {
+    display: flex;
+    padding: 0 0.5vw;
+}
+.story-3 img,
+.story-4 img {
+    width: 100%;
+}
+.story-3 .img-story-3-1,
+.story-3 .img-story-3-2,
+.story-4 .img-story-4-2,
+.story-4 .img-story-4-4 {
+    padding: 0 0.5vw;
+}
+
+.story-4 .img-story-4-3,
+.story-4 .img-story-4-1 {
+    padding: 0.5vh 0.5vw;
+}

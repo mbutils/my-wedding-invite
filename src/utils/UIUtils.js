@@ -1,20 +1,46 @@
 import { Informations } from "./informations";
 
-/**
- * 
- * @param {*} refName 
- * @param {*} start >100 hiện sớm hơn, <100 hiện muộn hơn
- * @param {*} end 
- * @returns 
- */
-export function scrollTriggerVar(refName, start, end) {
+export function scrollTriggerVar(refName) {
     return {
         trigger: refName,
-        start: 'top ' + (start || '100%'),
-        end: 'top ' + (end || '40%'),
-        scrub: true,
-        toggleActions: 'play reverse play reverse',
+        start: 'top 60%',
+        toggleActions: 'play none none none',
     }
+}
+export function toDefault(refName, top = 60, delay = 0, duration = 3) {
+    return {
+        x: 0,
+        y: 0,
+        opacity: 1,
+        duration: duration,
+        delay: delay,
+        scrollTrigger: {
+            trigger: refName,
+            start: 'top '+top+'%',
+            toggleActions: "play none none none",
+        }
+    }
+}
+export function toVisible(refName, top = 60, delay = 0, duration = 3) {
+    return {
+        opacity: 1,
+        duration: duration,
+        delay: delay,
+        scrollTrigger: {
+            trigger: refName,
+            start: 'top '+top+'%',
+            toggleActions: "play none none none",
+        }
+    }
+}
+
+export function getFirstFamily(guestOf) {
+    const obj = guestOf === 1 ? 'Groom' : 'Bride';
+    return Informations[obj];
+}
+export function getSecondFamily(guestOf) {
+    const obj = guestOf === 1 ? 'Bride' : 'Groom';
+    return Informations[obj];
 }
 
 export function getFirst(guestOf, key) {

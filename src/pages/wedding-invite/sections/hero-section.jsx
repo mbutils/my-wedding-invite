@@ -1,0 +1,131 @@
+import { useEffect } from 'react'
+import gsap from 'gsap'
+import "../../../styles/pages/wedding-invite/sections/hero.css";
+import { renderTextElement } from '../../../utils/WeddingUtils';
+import Flower1Ele from '../../ui/ui-elements/flower-1';
+
+function HeroSection() {
+    useEffect(() => {
+        const ctx = gsap.context(() => {
+            gsap.from('.bg-img img', {
+                y: -80,
+                opacity: 0.2,
+                duration: 1.2,
+                ease: 'sine.out',
+            })
+            gsap.from('.bg-img .bg-date--name', {
+                x: -50,
+                opacity: 0,
+                duration: 1,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+            gsap.from('.bg-img .bg-date--date', {
+                x: 50,
+                opacity: 0,
+                duration: 1,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+            gsap.from('.bg-quote', {
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+
+
+            // title
+            for (let i = 0; i < 3; i++) {
+                gsap.from('.heading .heading-' + i, {
+                    y: -30,
+                    opacity: 0,
+                    duration: 1.2,
+                    delay: 0.2 + (i-2)*0.2,
+                    ease: 'sine.out',
+                })
+            }
+            for (let i = 0; i < 5; i++) {
+                gsap.from('.hero-name .date-' + i, {
+                    y: 50,
+                    opacity: 0,
+                    duration: 1.5,
+                    delay: 0.2 + (i-2)*0.2,
+                    ease: 'sine.out',
+                })
+            }
+
+            gsap.from('.name--groom', {
+                x: -30,
+                opacity: 0,
+                duration: 1.5,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+            gsap.from('.name--bride', {
+                x: 30,
+                opacity: 0,
+                duration: 1.5,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+            gsap.from('.name--and', {
+                y: -30,
+                opacity: 0,
+                duration: 1.5,
+                delay: 1.2,
+                ease: 'sine.out',
+            })
+
+            gsap.from('.invite-title', {
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                delay: 2,
+                ease: 'sine.out',
+            })
+        })
+    
+        return () => ctx.revert()
+    }, [])
+
+    return (
+        <section className="section-hero">
+            <div className='bg-img'>
+                <img src="/imgs/prewedding/20231227_222422640_iOS.jpg" />
+                <div className='bg-date'>
+                    <div className='bg-date--name ff-brunet'>Ngày Chung Đôi</div>
+                    <div className='bg-date--date ff-justsun'>27 . 12 . 2026</div>
+                </div>
+                <div className='bg-quote ff-camaro'>
+                    HAI TA THÀNH ĐÔI
+                </div>
+            </div>
+            <div className="hero-name">
+                <div className='heading ff-spen'>
+                    {renderTextElement("Về một nhà", "heading")}
+                </div>
+                <div className='date ff-fzmadinahauthentic'>
+                    {renderTextElement("27 . 12 . 2026", "date")}
+                </div>
+            </div>
+            <div className="hero-title ff-fzthemoritza">
+                <div className="name name--groom">
+                    Q5uốc8 Huy5
+                </div>
+                <div className="name name--and">&</div>
+                <div className="name name--bride">
+                    P2han5 L2an6
+                </div>
+            </div>
+            <div className="hero-invite-title">
+                {/* <Flower1Ele styles={{ width:"8vw" }}/> */}
+                <div className='invite-title ff-chukyyustine'>Thư mời tiệc cưới</div>
+                {/* <Flower1Ele styles={{ width:"8vw" }}/> */}
+            </div>
+        </section>
+    )
+}
+
+export default HeroSection;
