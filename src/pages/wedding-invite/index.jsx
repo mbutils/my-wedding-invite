@@ -39,13 +39,21 @@ function WeddingInvitePage() {
         return () => clearTimeout(timer);
     }, []);
 
+    
+    const themes = [
+        { key: 0, value: 'sage-and-ivory', icon: <SkinFilled style={{color: "#586B5A"}}/> },
+        { key: 1, value: 'dusty-rose-and-ivory', icon: <SkinFilled style={{color: "#684C50"}}/> },
+        { key: 2, value: 'powder-blue', icon: <SkinFilled style={{color: "#344B60"}}/> },
+    ]
+
+
     async function init() {
         const id = searchParams.get('id');
         if (!id) return;
 
         const guest = await GuestListService.getByLink(id);
         setGuestInfo(guest);
-        changeTheme(hashString(guest.name));
+        changeTheme(guest?.relationship === 1 ? themes[hashString(guest.name)] : themes[1]);
     }
 
     function playAudio() {
@@ -71,14 +79,10 @@ function WeddingInvitePage() {
         <RsvpSection guestInfo={guestInfo} />,
     ]
 
-    const themes = [
-        { key: 0, value: 'sage-and-ivory', icon: <SkinFilled style={{color: "#586B5A"}}/> },
-        { key: 1, value: 'dusty-rose-and-ivory', icon: <SkinFilled style={{color: "#684C50"}}/> },
-        { key: 2, value: 'powder-blue', icon: <SkinFilled style={{color: "#344B60"}}/> },
-    ]
-
     function changeTheme(t) {
         setTheme(t.key);
+        console.log("theme",t);
+        
         document.documentElement.setAttribute('data-theme', t.value);
     }
 
