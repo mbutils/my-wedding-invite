@@ -22,7 +22,7 @@ function WeddingInvitePage() {
     });
     const [theme, setTheme] = useState(0);
     const [sealVisible, setSealVisible] = useState(true);
-    const [mute, setMute] = useState(false);
+    const [mute, setMute] = useState(true);
     const audioRef = useRef(null);
 
     useEffect(() => {
