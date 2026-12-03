@@ -2,9 +2,12 @@ import { CheckOutlined, DeleteOutlined, EditOutlined, ExclamationCircleTwoTone, 
 import "../../../styles/pages/admin-page/guest-info.css";
 import { Button, Tag, Tooltip } from "antd";
 import GuestListService from "../../../services/guestListService";
+import OnlineInviteModal from "./online-invite-modal";
+import { useState } from "react";
 
 function GuestInfo(props) {
-    const { guestInfo, reload, editModal } = props;
+    const { guestInfo, reload, editModal, messageApi } = props;
+    const [openInviteModal, setOpenInviteModal] = useState(false);
 
     async function updateInvited() {
         const toggeleInvite = !guestInfo.is_invite ? 1 : 0;
@@ -15,7 +18,8 @@ function GuestInfo(props) {
     return (
         <div className="guest-info-container">
             <div className="content-left">
-                <Button icon={<LinkOutlined />} size="small" className="mb-2" >
+                <Button icon={<LinkOutlined />} size="small" className="mb-2"
+                onClick={() => setOpenInviteModal(true)} >
                     Thiệp ĐT
                 </Button>
                 <Button icon={!guestInfo.is_invite ? <MailOutlined />: <CheckOutlined />} size="small" onClick={updateInvited}
@@ -67,6 +71,13 @@ function GuestInfo(props) {
                     <PhoneTwoTone twoToneColor={guestInfo.phone ? "#57b925" : "#a8a8a8"} />
                 </a>
             </div>
+
+            <OnlineInviteModal
+                visible={openInviteModal}
+                onClose={() => setOpenInviteModal(false)}
+                guestInfo={guestInfo}
+                messageApi={messageApi}
+            />
         </div>
     )
 }
