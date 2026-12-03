@@ -13,3 +13,9 @@
     /* width: 100%; */
     /* border-bottom: 1px solid #000000; */
 }
+
+.wedding-invite-page.seal-visible {
+    overflow: hidden;
+    height: 100vh;
+    touch-action: none;
+}

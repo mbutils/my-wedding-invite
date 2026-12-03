@@ -11,6 +11,7 @@ import { useSearchParams } from "react-router-dom";
 import WeddingSeal from "../ui/ui-elements/wedding-seal";
 import { hashString } from "../../utils/UIUtils";
 import weddingMusic from "../../assets/music/Ngày Đầu Tiên.mp3";
+import PetalEffect from "../ui/ui-elements/pedal-effect";
 
 
 function WeddingInvitePage() {
@@ -93,14 +94,14 @@ function WeddingInvitePage() {
 
     return (
         <>
-        {sealVisible && <WeddingSeal />}
+        {sealVisible ? <WeddingSeal /> : <PetalEffect count={10} />}
         <audio
             ref={audioRef}
             src={weddingMusic}
             loop
             preload="auto"
         />
-        <div className="wedding-invite-page">
+        <div className={'wedding-invite-page ' + (sealVisible ? 'seal-visible' : '')}>
             {/* <FloatButton.Group
                 trigger="click"
                 key="theme-select"
