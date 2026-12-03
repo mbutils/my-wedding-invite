@@ -5,33 +5,36 @@ import { renderTextElement } from '../../../utils/WeddingUtils';
 import Flower1Ele from '../../ui/ui-elements/flower-1';
 
 function HeroSection() {
+    const delayDef = 3;
+
     useEffect(() => {
         const ctx = gsap.context(() => {
             gsap.from('.bg-img img', {
-                y: -80,
+                y: -100,
                 opacity: 0.2,
-                duration: 1.2,
+                duration: 4,
+                delay: delayDef,
                 ease: 'sine.out',
             })
             gsap.from('.bg-img .bg-date--name', {
                 x: -50,
                 opacity: 0,
                 duration: 1,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
             gsap.from('.bg-img .bg-date--date', {
                 x: 50,
                 opacity: 0,
                 duration: 1,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
             gsap.from('.bg-quote', {
                 y: 50,
                 opacity: 0,
                 duration: 1,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
 
@@ -42,7 +45,7 @@ function HeroSection() {
                     y: -30,
                     opacity: 0,
                     duration: 1.2,
-                    delay: 0.2 + (i-2)*0.2,
+                    delay: delayDef + 0.2 + (i-2)*0.2,
                     ease: 'sine.out',
                 })
             }
@@ -51,7 +54,7 @@ function HeroSection() {
                     y: 50,
                     opacity: 0,
                     duration: 1.5,
-                    delay: 0.2 + (i-2)*0.2,
+                    delay: delayDef + 0.2 + (i-2)*0.2,
                     ease: 'sine.out',
                 })
             }
@@ -60,21 +63,21 @@ function HeroSection() {
                 x: -30,
                 opacity: 0,
                 duration: 1.5,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
             gsap.from('.name--bride', {
                 x: 30,
                 opacity: 0,
                 duration: 1.5,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
             gsap.from('.name--and', {
                 y: -30,
                 opacity: 0,
                 duration: 1.5,
-                delay: 1.2,
+                delay: delayDef + 1.2,
                 ease: 'sine.out',
             })
 
@@ -82,7 +85,7 @@ function HeroSection() {
                 y: 50,
                 opacity: 0,
                 duration: 1,
-                delay: 2,
+                delay: delayDef + 2,
                 ease: 'sine.out',
             })
         })

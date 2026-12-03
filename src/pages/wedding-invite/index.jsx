@@ -1,13 +1,16 @@
 import HeroSection from "./sections/hero-section";
 import "../../styles/pages/wedding-invite/index.css";
 import InvitationSection from "./sections/invitation-section";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import StorySection from "./sections/story-section";
 import { FloatButton } from "antd";
-import { CommentOutlined, CustomerServiceOutlined, MoonOutlined, SkinFilled, SunOutlined } from "@ant-design/icons";
+import { SkinFilled } from "@ant-design/icons";
 import RsvpSection from "./sections/rsvp-secion";
 import GuestListService from "../../services/guestListService";
 import { useSearchParams } from "react-router-dom";
+import WeddingSeal from "../ui/ui-elements/wedding-seal";
+import { hashString } from "../../utils/UIUtils";
+import weddingMusic from "../../assets/music/Ngày Đầu Tiên.mp3";
 
 
 function WeddingInvitePage() {
@@ -18,10 +21,22 @@ function WeddingInvitePage() {
         relationship: 1,
     });
     const [theme, setTheme] = useState(0);
+    const [sealVisible, setSealVisible] = useState(true);
+    const [mute, setMute] = useState(false);
+    const audioRef = useRef(null);
 
     useEffect(() => {
+        playAudio();
         init();
     },[]);
+
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            setSealVisible(false);
+        }, 5000);
+
+        return () => clearTimeout(timer);
+    }, []);
 
     async function init() {
         const id = searchParams.get('id');
@@ -29,6 +44,23 @@ function WeddingInvitePage() {
 
         const guest = await GuestListService.getByLink(id);
         setGuestInfo(guest);
+        changeTheme(hashString(guest.name));
+    }
+
+    function playAudio() {
+        const audio = audioRef.current;
+
+        if (!audio) return;
+
+        audio.volume = 0.5;
+        audio.loop = true;
+
+        audio.play()
+            .then(() => setMute(false))
+            .catch(() => {
+                // Autoplay bị trình duyệt chặn
+                setMute(true);
+            });
     }
 
     const sectionsOrder = [
@@ -49,10 +81,27 @@ function WeddingInvitePage() {
         document.documentElement.setAttribute('data-theme', t.value);
     }
 
+    async function toggleMute() {
+        const currentMute = !mute;
+        setMute(!mute);
+        if (currentMute) {
+            await audioRef.current?.pause();
+        } else {
+            await audioRef.current?.play();
+        }
+    }
+
     return (
         <>
+        {sealVisible && <WeddingSeal />}
+        <audio
+            ref={audioRef}
+            src={weddingMusic}
+            loop
+            preload="auto"
+        />
         <div className="wedding-invite-page">
-            <FloatButton.Group
+            {/* <FloatButton.Group
                 trigger="click"
                 key="theme-select"
                 placement="top"
@@ -62,7 +111,13 @@ function WeddingInvitePage() {
                 {themes.map((t) => (
                     <FloatButton icon={t.icon} key={t.key} onClick={() => changeTheme(t)}/>
                 ))}
-            </FloatButton.Group>
+            </FloatButton.Group> */}
+            <FloatButton
+                shape="circle"
+                onClick={toggleMute}
+                icon={!mute ? <img style={{width:"6vw"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
+                        : <img style={{width:"6vw"}} src="/imgs/ui/mute.png" />}
+            />
 
             {sectionsOrder.map((section, ind) => (
                 <div className="section-wrapper" key={ind}>

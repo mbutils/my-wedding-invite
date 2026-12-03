@@ -94,7 +94,7 @@ function InvitationSection(props) {
                     opacity: 0,
                 },
                 // to
-                UIUtils.toVisible('.couple-images .name-2', 90)
+                UIUtils.toVisible('.couple-images .name-2', 80)
             )
             gsap.fromTo('.film-strip',
                 // from

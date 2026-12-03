@@ -52,3 +52,13 @@ export function getSecond(guestOf, key) {
     const obj = guestOf === 1 ? 'Bride' : 'Groom';
     return Informations[obj][key];
 }
+
+export function hashString(str) {
+    let hash = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        hash = (hash * 31 + str.charCodeAt(i)) | 0;
+    }
+
+    return (hash >>> 0) % 3;
+}

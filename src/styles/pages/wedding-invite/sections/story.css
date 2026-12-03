@@ -73,6 +73,7 @@
 .story-4 {
     display: flex;
     padding: 0 0.5vw;
+    background-color: var(--wi-color-surface);
 }
 .story-3 img,
 .story-4 img {

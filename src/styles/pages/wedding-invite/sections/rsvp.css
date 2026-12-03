@@ -108,23 +108,7 @@
     cursor: pointer;
 }
 .gift-content .gift-icon img {
-    width: 30%;
-}
-.gift-content .gift-icon  {
-  animation: gift-attention 2s ease-in-out infinite;
-  transform-origin: center bottom;
-  margin-bottom: 2vh;
-}
-
-@keyframes gift-attention {
-  0%, 65%, 100% { transform: rotate(0deg) scale(1); }
-  68% { transform: rotate(-15deg) scale(1.05); }
-  72% { transform: rotate(15deg) scale(1.05); }
-  76% { transform: rotate(-12deg); }
-  80% { transform: rotate(12deg); }
-  84% { transform: rotate(-5deg); }
-  88% { transform: rotate(5deg); }
-  92% { transform: rotate(0deg) scale(1); }
+    width: 40%;
 }
 
 

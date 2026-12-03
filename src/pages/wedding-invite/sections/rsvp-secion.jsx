@@ -122,7 +122,7 @@ function RsvpSection(props) {
             </div>
             <div className='gift-content' onClick={() => setOpenQR(true)}>
                 <div className='gift-icon'>
-                    <img src="/imgs/ui/valentines-day.png" />
+                    <img src="/imgs/ui/wired-lineal-412-gift-hover-squeeze.gif" />
                 </div>
                 <div className='gift-text ff-roycou'>
                     Gửi Quà Mừng
