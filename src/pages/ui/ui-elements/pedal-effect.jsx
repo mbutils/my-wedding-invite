@@ -27,7 +27,7 @@ export default function PetalEffect({ count = 18 }) {
 
             img.className = "falling-petal";
 
-            const width = gsap.utils.random(12, 30);
+            const width = gsap.utils.random(6, 16);
             const startX = gsap.utils.random(0, window.innerWidth);
             const duration = gsap.utils.random(7, 15);
 
@@ -85,5 +85,11 @@ export default function PetalEffect({ count = 18 }) {
         };
     }, [count]);
 
-    return <div ref={containerRef} className="petal-container" />;
+    return (
+    <div
+        ref={containerRef}
+        className="petal-container"
+        aria-hidden="true"
+    />
+);
 }

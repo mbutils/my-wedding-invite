@@ -94,7 +94,8 @@ function WeddingInvitePage() {
 
     return (
         <>
-        {sealVisible ? <WeddingSeal /> : <PetalEffect count={10} />}
+        {sealVisible ? <WeddingSeal /> : null}
+        <PetalEffect count={10} />
         <audio
             ref={audioRef}
             src={weddingMusic}
