@@ -33,7 +33,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toVisible('.img-story-1', 100, 0.8, 2)
+                toVisible('.img-story-1', 100, 0.5, 2)
             )
             gsap.fromTo('.img-story-2',
                 // from
@@ -41,7 +41,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toVisible('.img-story-2', 100, 1.2, 2)
+                toVisible('.img-story-2', 100, 0.5, 2)
             )
             gsap.fromTo('.img-story-3',
                 // from
@@ -49,7 +49,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toVisible('.img-story-3', 100, 1.8, 2)
+                toVisible('.img-story-3', 100, 0.5, 2)
             )
             gsap.fromTo('.story-txt-1',
                 // from
@@ -91,7 +91,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 80, +(Math.random() * 1).toFixed(1), 1)
+                    toDefault(ref, 80, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var scrollX2 = [
@@ -105,7 +105,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 1)
+                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var scrollV = [
@@ -118,7 +118,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toVisible(ref, 70, +(Math.random() * 1).toFixed(1), 1)
+                    toVisible(ref, 70, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
         })
@@ -144,7 +144,7 @@ function StorySection() {
                 </div>
 
                 <div className='story-txt-1 ff-chukyyustine'>
-                    Cảm ơn vì đã cùng nhau đi đến đây
+                    Cảm ơn vì đã chọn đồng hành cùng nhau
                 </div>
             </div>
 
