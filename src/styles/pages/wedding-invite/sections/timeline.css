@@ -1,5 +1,5 @@
 .timeline-section {
-    background-color: var(--wi-color-accent);
+    background-color: var(--wi-color-heading);
     min-height: 50vh;
     position: relative;
 }
@@ -21,9 +21,7 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
-    filter: brightness(0) saturate(100%)
-        invert(91%) sepia(15%) saturate(350%)
-        hue-rotate(340deg) brightness(105%);
+    filter: var(--wi-filter-background);
 }
 
 .countdown .countdown-timer .title,
@@ -89,9 +87,7 @@
 .timeline-section .timeline-item img {
     width: 14vw;
     object-fit: contain;
-    filter: brightness(0) saturate(100%)
-        invert(91%) sepia(15%) saturate(350%)
-        hue-rotate(340deg) brightness(105%);
+    filter: var(--wi-filter-background);
 }
 .timeline img.timeline-img-0 {
     width: 8vw;
@@ -129,9 +125,7 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
-    filter: brightness(0) saturate(100%)
-        invert(91%) sepia(15%) saturate(350%)
-        hue-rotate(340deg) brightness(105%);
+    filter: var(--wi-filter-background);
 }
 
 .element.flower-1 {

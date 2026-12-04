@@ -45,7 +45,7 @@ function WeddingInvitePage() {
         { key: 0, value: 'sage-and-ivory', icon: <SkinFilled style={{color: "#586B5A"}}/> },
         { key: 1, value: 'dusty-rose-and-ivory', icon: <SkinFilled style={{color: "#684C50"}}/> },
         { key: 2, value: 'powder-blue', icon: <SkinFilled style={{color: "#344B60"}}/> },
-        { key: 3, value: 'classic-cream-mocha', icon: <SkinFilled style={{color: "#5A4640"}}/> },
+        { key: 3, value: 'burgundy', icon: <SkinFilled style={{color: "#790B13"}}/> },
     ]
 
 
@@ -71,12 +71,12 @@ function WeddingInvitePage() {
         audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
         audio.load();
 
-        audio.play()
-            .then(() => setMute(false))
-            .catch(() => {
-                // Autoplay bị trình duyệt chặn
-                setMute(true);
-            });
+        // audio.play()
+        //     .then(() => setMute(false))
+        //     .catch(() => {
+        //         // Autoplay bị trình duyệt chặn
+        //         setMute(true);
+        //     });
     }
 
     const sectionsOrder = [
@@ -89,6 +89,8 @@ function WeddingInvitePage() {
 
     function changeTheme(t) {
         setTheme(t.key);
+        console.log("theme",t);
+        
         document.documentElement.setAttribute('data-theme', t.value);
     }
 
@@ -98,7 +100,7 @@ function WeddingInvitePage() {
         if (currentMute) {
             await audioRef.current?.pause();
         } else {
-            await audioRef.current?.play();
+            // await audioRef.current?.play();
         }
     }
 
@@ -113,7 +115,7 @@ function WeddingInvitePage() {
             preload="auto"
         />
         <div className={'wedding-invite-page ' + (sealVisible ? 'seal-visible' : '')}>
-            {/* <FloatButton.Group
+            <FloatButton.Group
                 trigger="click"
                 key="theme-select"
                 placement="top"
@@ -123,13 +125,13 @@ function WeddingInvitePage() {
                 {themes.map((t) => (
                     <FloatButton icon={t.icon} key={t.key} onClick={() => changeTheme(t)}/>
                 ))}
-            </FloatButton.Group> */}
-            <FloatButton
+            </FloatButton.Group>
+            {/* <FloatButton
                 shape="circle"
                 onClick={toggleMute}
                 icon={!mute ? <img style={{width:"6vw"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
                         : <img style={{width:"6vw"}} src="/imgs/ui/mute.png" />}
-            />
+            /> */}
 
             {sectionsOrder.map((section, ind) => (
                 <div className="section-wrapper" key={ind}>
