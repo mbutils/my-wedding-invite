@@ -10,16 +10,17 @@ import GuestListService from "../../services/guestListService";
 import { useSearchParams } from "react-router-dom";
 import WeddingSeal from "../ui/ui-elements/wedding-seal";
 import { hashString } from "../../utils/UIUtils";
-import weddingMusic from "../../assets/music/Ngày Đầu Tiên.mp3";
 import PetalEffect from "../ui/ui-elements/pedal-effect";
 
+import weddingMusic1 from "../../assets/music/Ngày Đầu Tiên.mp3";
+import weddingMusic2 from "../../assets/music/Em Ơi Sau Này.mp3";
 
 function WeddingInvitePage() {
     const [searchParams] = useSearchParams();
     const [guestInfo, setGuestInfo] = useState({
         name: "Quý khách",
         attachment_invite_txt: null,
-        relationship: 1,
+        relationship: 2,
     });
     const [theme, setTheme] = useState(0);
     const [sealVisible, setSealVisible] = useState(true);
@@ -27,7 +28,6 @@ function WeddingInvitePage() {
     const audioRef = useRef(null);
 
     useEffect(() => {
-        playAudio();
         init();
     },[]);
 
@@ -54,6 +54,7 @@ function WeddingInvitePage() {
         const guest = await GuestListService.getByLink(id);
         setGuestInfo(guest);
         changeTheme(guest?.relationship === 1 ? themes[hashString(guest.name)] : themes[1]);
+        playAudio();
     }
 
     function playAudio() {
@@ -63,6 +64,9 @@ function WeddingInvitePage() {
 
         audio.volume = 0.5;
         audio.loop = true;
+
+        audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
+        audio.load();
 
         audio.play()
             .then(() => setMute(false))
@@ -81,8 +85,6 @@ function WeddingInvitePage() {
 
     function changeTheme(t) {
         setTheme(t.key);
-        console.log("theme",t);
-        
         document.documentElement.setAttribute('data-theme', t.value);
     }
 
@@ -102,7 +104,7 @@ function WeddingInvitePage() {
         <PetalEffect count={10} />
         <audio
             ref={audioRef}
-            src={weddingMusic}
+            src={weddingMusic1}
             loop
             preload="auto"
         />
