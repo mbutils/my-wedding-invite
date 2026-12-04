@@ -1,0 +1,180 @@
+.timeline-section {
+    background-color: var(--wi-color-accent);
+    min-height: 50vh;
+    position: relative;
+}
+
+.timeline-section .countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+}
+.countdown .countdown-img {
+    width: 60vw;
+    position: absolute;
+    top: 2vh;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.countdown .countdown-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(0) saturate(100%)
+        invert(91%) sepia(15%) saturate(350%)
+        hue-rotate(340deg) brightness(105%);
+}
+
+.countdown .countdown-timer .title,
+.countdown .countdown-timer .timer-days,
+.countdown .countdown-timer .timer-hours,
+.countdown .countdown-timer .timer-seconds {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--wi-color-background);
+    font-size: 4vw;
+}
+.countdown .countdown-timer span {
+    margin-left: 1vw;
+}
+.countdown .countdown-timer .title {
+    font-size: 4vw;
+    margin-bottom: 1vh;
+    text-transform: uppercase;
+}
+.countdown .countdown-timer .timer-days {
+    font-size: 6vw;
+}
+
+
+/* .countdown .countdown-img {
+    width: 60vw;
+    height: 80vh;
+}
+.countdown .countdown-img::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-image: url('/imgs/ui/vintage frame black line_13022485.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: grid;
+    filter: brightness(0) saturate(100%)
+        invert(91%) sepia(15%) saturate(350%)
+        hue-rotate(340deg) brightness(105%);
+}
+.countdown .countdown-timer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--wi-color-background);
+} */
+
+
+.timeline-section .timeline {
+    padding-bottom: 15vh;
+}
+.timeline-section .timeline-item {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    color: var(--wi-color-background);
+}
+.timeline-section .timeline-item img {
+    width: 14vw;
+    object-fit: contain;
+    filter: brightness(0) saturate(100%)
+        invert(91%) sepia(15%) saturate(350%)
+        hue-rotate(340deg) brightness(105%);
+}
+.timeline img.timeline-img-0 {
+    width: 8vw;
+    margin: 0 3vw;
+}
+
+.timeline-item .timeline-time {
+    min-width: 40vw;
+    height: 100%;
+    padding-right: 4vw;
+    font-size: 5vw;
+    border-right: 1px solid var(--wi-color-background);
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.timeline-item .timeline-activity {
+    font-size: 5vw;
+    display: flex;
+    align-items: center;
+}
+.timeline-item .timeline-activity .timeline-activity-text {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+.timeline-section .element {
+    width: 20vw;
+    position: absolute;
+}
+.timeline-section .element img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(0) saturate(100%)
+        invert(91%) sepia(15%) saturate(350%)
+        hue-rotate(340deg) brightness(105%);
+}
+
+.element.flower-1 {
+    width: 25vw;
+    bottom: -1vh;
+    left: -3vw;
+}
+.element.flower-8 {
+    width: 13vw;
+    bottom: -1vh;
+    left: 17vw;
+}
+.element.flower-2 {
+    bottom: 6vh;
+    left: -3vw;
+}
+.element.flower-4 {
+    bottom: -2vh;
+    left: 30vw;
+}
+
+
+.element.flower-3 {
+    bottom: 50vh;
+    left: -10vw;
+    width: 25vw;
+}
+
+.element.flower-7 {
+    width: 25vw;
+    bottom: -1vh;
+    right: -5vw;
+}
+.element.butterfly-2 {
+    width: 50vw;
+    bottom: 10vh;
+    right: 10vw;
+}
+
+.element.butterfly-1 {
+    width: 25vw;
+    top: 0vh;
+    right: 0vw;
+}
+
+

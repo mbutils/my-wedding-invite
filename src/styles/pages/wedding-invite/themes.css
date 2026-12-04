@@ -36,8 +36,8 @@
 [data-theme="classic-cream-mocha"] {
     /* Primary colors */
     --wi-color-primary: #E8DDD5;        /* Màu chủ đạo (Be hồng phấn nhạt - nền khung thiệp) */
-    --wi-color-background: #FAF7F2;     /* Màu nền chính (Trắng kem ấm) */
-    --wi-color-accent: #5A4640;         /* Màu nhấn (Nâu sáp trầm - con dấu sáp, điểm nhấn chính) */
+    --wi-color-background: #FFF0DC;     /* Màu nền chính (Trắng kem ấm) */
+    --wi-color-accent: #790B13;         /* Màu nhấn (Nâu sáp trầm - con dấu sáp, điểm nhấn chính) */
 
     /* Text and interactive elements */
     --wi-color-text: #3E3532;           /* Màu chữ chính (Xám nâu đậm - dễ đọc, hài hòa) */

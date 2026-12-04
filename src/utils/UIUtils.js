@@ -60,5 +60,39 @@ export function hashString(str) {
         hash = (hash * 31 + str.charCodeAt(i)) | 0;
     }
 
-    return (hash >>> 0) % 3;
+    return (hash >>> 0) % 4;
 }
+
+export const getCountdown = (targetDate) => {
+    const now = new Date().getTime();
+    const target = new Date(targetDate).getTime();
+
+    let distance = target - now;
+
+    if (distance <= 0) {
+        return {
+            days: 0,
+            hours: 0,
+            minutes: 0,
+            expired: true
+        };
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    distance %= 1000 * 60 * 60 * 24;
+
+    const hours = Math.floor(distance / (1000 * 60 * 60));
+    distance %= 1000 * 60 * 60;
+
+    const minutes = Math.floor(distance / (1000 * 60));
+
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    return {
+        days,
+        hours,
+        minutes,
+        seconds,
+        expired: false
+    };
+};

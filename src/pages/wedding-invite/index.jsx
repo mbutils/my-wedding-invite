@@ -14,6 +14,7 @@ import PetalEffect from "../ui/ui-elements/pedal-effect";
 
 import weddingMusic1 from "../../assets/music/ngay-dau-tien.mp3";
 import weddingMusic2 from "../../assets/music/em-oi-sau-nay.mp3";
+import TimelineSection from "./sections/timeline-section";
 
 function WeddingInvitePage() {
     const [searchParams] = useSearchParams();
@@ -44,6 +45,7 @@ function WeddingInvitePage() {
         { key: 0, value: 'sage-and-ivory', icon: <SkinFilled style={{color: "#586B5A"}}/> },
         { key: 1, value: 'dusty-rose-and-ivory', icon: <SkinFilled style={{color: "#684C50"}}/> },
         { key: 2, value: 'powder-blue', icon: <SkinFilled style={{color: "#344B60"}}/> },
+        { key: 3, value: 'classic-cream-mocha', icon: <SkinFilled style={{color: "#5A4640"}}/> },
     ]
 
 
@@ -52,8 +54,9 @@ function WeddingInvitePage() {
         if (!id) return;
 
         const guest = await GuestListService.getByLink(id);
+        console.log('id', id, guest);
         setGuestInfo(guest);
-        changeTheme(guest?.relationship === 1 ? themes[hashString(guest.name)] : themes[1]);
+        changeTheme(guest?.relationship === 1 ? themes[hashString(guest.name)] : themes[3]);
         playAudio();
     }
 
@@ -68,17 +71,18 @@ function WeddingInvitePage() {
         audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
         audio.load();
 
-        audio.play()
-            .then(() => setMute(false))
-            .catch(() => {
-                // Autoplay bị trình duyệt chặn
-                setMute(true);
-            });
+        // audio.play()
+        //     .then(() => setMute(false))
+        //     .catch(() => {
+        //         // Autoplay bị trình duyệt chặn
+        //         setMute(true);
+        //     });
     }
 
     const sectionsOrder = [
         <HeroSection />,
         <InvitationSection guestInfo={guestInfo} />,
+        <TimelineSection guestInfo={guestInfo} />,
         <StorySection />,
         <RsvpSection guestInfo={guestInfo} />,
     ]
@@ -94,7 +98,7 @@ function WeddingInvitePage() {
         if (currentMute) {
             await audioRef.current?.pause();
         } else {
-            await audioRef.current?.play();
+            // await audioRef.current?.play();
         }
     }
 

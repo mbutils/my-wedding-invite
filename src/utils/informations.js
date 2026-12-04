@@ -20,10 +20,10 @@ export const Informations = {
             lunar: "19 tháng 11 năm Bính Ngọ",
         },
         timeline: [
-            { time: "08:00 AM", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },
-            { time: "11:00 AM", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
-            { time: "01:00 PM", activity: "Đón dâu", img: "/imgs/ui/car.png" },
-            { time: "03:00 PM", activity: "Lễ cưới", img: "/imgs/ui/rings.png" },
+            { time: "09:00", activity: "Đón khách", img: "/imgs/ui/guest.png" },
+            { time: "10:00", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
+            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/car.png" },
+            { time: "15:00", activity: "Lễ Thành Hôn", img: "/imgs/ui/rings.png" },
         ]
     },
 
@@ -49,10 +49,11 @@ export const Informations = {
             lunar: "19 tháng 11 năm Bính Ngọ",
         },
         timeline: [
-            { time: "08:00 AM", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },
-            { time: "11:00 AM", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
-            { time: "01:00 PM", activity: "Lễ vu quy", img: "/imgs/ui/flower.png" },
-            { time: "03:00 PM", activity: "Đưa dâu", img: "/imgs/ui/rings.png" },
+            { time: "09:00", activity: "Đón khách", img: "/imgs/ui/guest.png" },
+            { time: "10:00", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
+            { time: "11:30", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },
+            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/car.png" },
+            { time: "15:00", activity: "Lễ Thành Hôn", img: "/imgs/ui/rings.png" },
         ]
     }
 };
