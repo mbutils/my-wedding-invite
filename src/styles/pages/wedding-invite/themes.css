@@ -33,6 +33,23 @@
     --wi-color-border: #A59B8B;         /* Màu chủ đạo */
 }
 
+[data-theme="classic-cream-mocha"] {
+    /* Primary colors */
+    --wi-color-primary: #E8DDD5;        /* Màu chủ đạo (Be hồng phấn nhạt - nền khung thiệp) */
+    --wi-color-background: #FAF7F2;     /* Màu nền chính (Trắng kem ấm) */
+    --wi-color-accent: #5A4640;         /* Màu nhấn (Nâu sáp trầm - con dấu sáp, điểm nhấn chính) */
+
+    /* Text and interactive elements */
+    --wi-color-text: #3E3532;           /* Màu chữ chính (Xám nâu đậm - dễ đọc, hài hòa) */
+    --wi-color-heading: #5A4640;        /* Màu tiêu đề (Nâu sáp trầm - tên cô dâu chú rể) */
+    --wi-color-button: #5A4640;         /* Màu nút bấm (Nâu sáp trầm tạo độ tương phản tốt) */
+
+    /* Supporting colors */
+    --wi-color-surface: #F3ECE6;        /* Nền phụ / thẻ nổi (Kem ngà đậm hơn nền chính một chút) */
+    --wi-color-detail: #5D6B53;         /* Chi tiết trang trí (Xanh rêu trầm của lá cây) */
+    --wi-color-border: #C8B9A6;         /* Đường viền, khung hoa văn (Vàng champagne / Be trầm) */
+}
+
 [data-theme="dusty-rose-and-ivory"] {
     --wi-color-primary: #EAD8D5;
     --wi-color-background: #FBF6F0;
