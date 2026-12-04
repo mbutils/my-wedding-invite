@@ -12,8 +12,8 @@ import WeddingSeal from "../ui/ui-elements/wedding-seal";
 import { hashString } from "../../utils/UIUtils";
 import PetalEffect from "../ui/ui-elements/pedal-effect";
 
-import weddingMusic1 from "../../assets/music/Ngày Đầu Tiên.mp3";
-import weddingMusic2 from "../../assets/music/Em Ơi Sau Này.mp3";
+import weddingMusic1 from "../../assets/music/ngay-dau-tien.mp3";
+import weddingMusic2 from "../../assets/music/em-oi-sau-nay.mp3";
 
 function WeddingInvitePage() {
     const [searchParams] = useSearchParams();
