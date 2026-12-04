@@ -56,7 +56,7 @@ function TimelineSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 70)
+                    UIUtils.toDefault(ref, 80)
                 )
             })
             var scrollX2 = [
@@ -71,7 +71,7 @@ function TimelineSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 70)
+                    UIUtils.toDefault(ref, 75)
                 )
             })
 
