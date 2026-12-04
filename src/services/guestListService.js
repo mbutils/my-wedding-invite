@@ -46,9 +46,12 @@ const GuestListService = {
     async insertGuest(req) {
         const { data, error } = await supabase
             .from('guest')
-            .insert([req]);
+            .insert([req])
+            .select('id')
+            .single();
         
         if (error) throw error;
+        return data.id;
     },
 
     async updateGuest(guestId, req) {
@@ -61,7 +64,7 @@ const GuestListService = {
         if (error) throw error;
     },
 
-    async updateLink() {
+    async updateLink(guestId) {
         const { data, error } = await supabase.rpc('reset_guest_link', {
             p_guest_id: guestId,
         });

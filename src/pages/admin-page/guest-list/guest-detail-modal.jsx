@@ -56,7 +56,8 @@ function GuestDetailModal(props) {
     async function handleSave(values) {
         setLoading(true);
         if (mode === "add") {
-            await GuestListService.insertGuest(values);
+            const newGuestId = await GuestListService.insertGuest(values);
+            await GuestListService.updateLink(newGuestId);
             onClose(true);
             setLoading(false);
             messageApi.open({
