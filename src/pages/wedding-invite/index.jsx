@@ -71,12 +71,12 @@ function WeddingInvitePage() {
         audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
         audio.load();
 
-        // audio.play()
-        //     .then(() => setMute(false))
-        //     .catch(() => {
-        //         // Autoplay bị trình duyệt chặn
-        //         setMute(true);
-        //     });
+        audio.play()
+            .then(() => setMute(false))
+            .catch(() => {
+                // Autoplay bị trình duyệt chặn
+                setMute(true);
+            });
     }
 
     const sectionsOrder = [
@@ -98,7 +98,7 @@ function WeddingInvitePage() {
         if (currentMute) {
             await audioRef.current?.pause();
         } else {
-            // await audioRef.current?.play();
+            await audioRef.current?.play();
         }
     }
 
