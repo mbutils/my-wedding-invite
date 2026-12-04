@@ -13,7 +13,7 @@
 .countdown .countdown-img {
     width: 60vw;
     position: absolute;
-    top: 2vh;
+    top: 1vh;
     left: 50%;
     transform: translateX(-50%);
 }
@@ -176,5 +176,9 @@
     top: 0vh;
     right: 0vw;
 }
-
+.element.flower-9 {
+    width: 18vw;
+    top: 16vh;
+    right: -8vw;
+}
 

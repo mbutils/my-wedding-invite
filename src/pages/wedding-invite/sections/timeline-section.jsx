@@ -56,12 +56,12 @@ function TimelineSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 80)
+                    UIUtils.toDefault(ref, 70)
                 )
             })
             var scrollX2 = [
                 '.flower-9','.flower-8','.butterfly-2','.countdown-timer .title','.countdown-timer .timer-seconds',
-                '.countdown-timer .timer-days'
+                '.countdown-timer .timer-days', '.flower-9'
             ];
             scrollX2.forEach(ref => {
                 gsap.fromTo(ref,
@@ -71,7 +71,7 @@ function TimelineSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 80)
+                    UIUtils.toDefault(ref, 70)
                 )
             })
 
@@ -184,10 +184,10 @@ function TimelineSection(props) {
             <div className={`element flower-8`}>
                 <img src={`/imgs/ui/grass-2.png`} alt="Flower 8" />
             </div>
-            {/* <div className={`element flower-9`}>
-                <img src={`/imgs/ui/grass-4.png`} alt="Flower 9" />
+            <div className={`element flower-9`}>
+                <img src={`/imgs/ui/grass-6.png`} alt="Flower 9" />
             </div>
-            <div className={`element flower-10`}>
+            {/* <div className={`element flower-10`}>
                 <img src={`/imgs/ui/grass-6.png`} alt="Flower 10" />
             </div>
             <div className={`element flower-11`}>
