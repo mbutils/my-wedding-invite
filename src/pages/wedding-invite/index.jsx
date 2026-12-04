@@ -71,12 +71,12 @@ function WeddingInvitePage() {
         audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
         audio.load();
 
-        // audio.play()
-        //     .then(() => setMute(false))
-        //     .catch(() => {
-        //         // Autoplay bị trình duyệt chặn
-        //         setMute(true);
-        //     });
+        audio.play()
+            .then(() => setMute(false))
+            .catch(() => {
+                // Autoplay bị trình duyệt chặn
+                setMute(true);
+            });
     }
 
     const sectionsOrder = [
@@ -100,7 +100,7 @@ function WeddingInvitePage() {
         if (currentMute) {
             await audioRef.current?.pause();
         } else {
-            // await audioRef.current?.play();
+            await audioRef.current?.play();
         }
     }
 
@@ -115,23 +115,24 @@ function WeddingInvitePage() {
             preload="auto"
         />
         <div className={'wedding-invite-page ' + (sealVisible ? 'seal-visible' : '')}>
+            <FloatButton
+                shape="circle"
+                onClick={toggleMute}
+                style={{ insetInlineEnd: 24 }}
+                icon={!mute ? <img style={{width:"6vw"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
+                        : <img style={{width:"6vw"}} src="/imgs/ui/mute.png" />}
+            />
             <FloatButton.Group
                 trigger="click"
                 key="theme-select"
                 placement="top"
-                style={{ insetInlineEnd: 24 }}
+                style={{ insetInlineEnd: 94 }}
                 icon={themes[theme].icon}
             >
                 {themes.map((t) => (
                     <FloatButton icon={t.icon} key={t.key} onClick={() => changeTheme(t)}/>
                 ))}
             </FloatButton.Group>
-            {/* <FloatButton
-                shape="circle"
-                onClick={toggleMute}
-                icon={!mute ? <img style={{width:"6vw"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
-                        : <img style={{width:"6vw"}} src="/imgs/ui/mute.png" />}
-            /> */}
 
             {sectionsOrder.map((section, ind) => (
                 <div className="section-wrapper" key={ind}>
