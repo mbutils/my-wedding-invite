@@ -2,7 +2,7 @@
     position: relative;
     color: var(--wi-color-text);
     background-color: var(--wi-color-primary);
-    padding-bottom: 3vh;
+    padding: 3vh 0;
 }
 
 .section-invitation .invite-guest {
@@ -68,7 +68,7 @@
 }
 .section-invitation .greeting .couple-images .title {
     font-size: 7vw;
-    color: var(--wi-color-border);
+    color: var(--wi-color-detail);
 }
 
 .section-invitation .greeting .couple-images {
@@ -146,6 +146,6 @@
 
 .wedding-program .lunar-time {
     text-align: center;
-    color: var(--wi-color-border);
+    color: var(--wi-color-detail);
     font-size: 3.5vw;
 }

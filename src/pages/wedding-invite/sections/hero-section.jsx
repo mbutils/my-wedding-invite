@@ -59,35 +59,35 @@ function HeroSection() {
                 })
             }
 
-            gsap.from('.name--groom', {
-                x: -30,
-                opacity: 0,
-                duration: 1.5,
-                delay: delayDef + 1.2,
-                ease: 'sine.out',
-            })
-            gsap.from('.name--bride', {
-                x: 30,
-                opacity: 0,
-                duration: 1.5,
-                delay: delayDef + 1.2,
-                ease: 'sine.out',
-            })
-            gsap.from('.name--and', {
-                y: -30,
-                opacity: 0,
-                duration: 1.5,
-                delay: delayDef + 1.2,
-                ease: 'sine.out',
-            })
+            // gsap.from('.name--groom', {
+            //     x: -30,
+            //     opacity: 0,
+            //     duration: 1.5,
+            //     delay: delayDef + 1.2,
+            //     ease: 'sine.out',
+            // })
+            // gsap.from('.name--bride', {
+            //     x: 30,
+            //     opacity: 0,
+            //     duration: 1.5,
+            //     delay: delayDef + 1.2,
+            //     ease: 'sine.out',
+            // })
+            // gsap.from('.name--and', {
+            //     y: -30,
+            //     opacity: 0,
+            //     duration: 1.5,
+            //     delay: delayDef + 1.2,
+            //     ease: 'sine.out',
+            // })
 
-            gsap.from('.invite-title', {
-                y: 50,
-                opacity: 0,
-                duration: 1,
-                delay: delayDef + 2,
-                ease: 'sine.out',
-            })
+            // gsap.from('.invite-title', {
+            //     y: 50,
+            //     opacity: 0,
+            //     duration: 1,
+            //     delay: delayDef + 2,
+            //     ease: 'sine.out',
+            // })
         })
     
         return () => ctx.revert()
@@ -105,7 +105,18 @@ function HeroSection() {
                     HAI TA THÀNH ĐÔI
                 </div>
             </div>
-            <div className="hero-name">
+            {/* <div className='hero-footer'>
+                <div className={`hf-item flower-h-1`}>
+                    <img src={`/imgs/ui/flower-9.png`} alt="Flower 1" />
+                </div>
+                <div className={`hf-item flower-h-2`}>
+                    <img src={`/imgs/ui/flower-10.png`} alt="Flower 2" />
+                </div>
+                <div className='hf-item butterfly-h-1'>
+                    <img src="/imgs/ui/butterfly-3.png" alt="Butterfly 1" />
+                </div>
+            </div> */}
+            {/* <div className="hero-name">
                 <div className='heading ff-spen'>
                     {renderTextElement("Về một nhà", "heading")}
                 </div>
@@ -123,10 +134,8 @@ function HeroSection() {
                 </div>
             </div>
             <div className="hero-invite-title">
-                {/* <Flower1Ele styles={{ width:"8vw" }}/> */}
                 <div className='invite-title ff-chukyyustine'>Thư mời tiệc cưới</div>
-                {/* <Flower1Ele styles={{ width:"8vw" }}/> */}
-            </div>
+            </div> */}
         </section>
     )
 }

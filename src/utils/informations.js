@@ -22,7 +22,7 @@ export const Informations = {
         timeline: [
             { time: "09:00", activity: "Đón khách", img: "/imgs/ui/guest.png" },
             { time: "10:00", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
-            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/car.png" },
+            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/cake.png" },
             { time: "15:00", activity: "Lễ Thành Hôn", img: "/imgs/ui/rings.png" },
         ]
     },
@@ -52,7 +52,7 @@ export const Informations = {
             { time: "09:00", activity: "Đón khách", img: "/imgs/ui/guest.png" },
             { time: "10:00", activity: "Tiệc trưa", img: "/imgs/ui/plate.png" },
             { time: "11:30", activity: "Chụp ảnh photobooth", img: "/imgs/ui/photobooth.png" },
-            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/car.png" },
+            { time: "13:00", activity: "Lễ Vu Quy", img: "/imgs/ui/cake.png" },
             { time: "15:00", activity: "Lễ Thành Hôn", img: "/imgs/ui/rings.png" },
         ]
     }

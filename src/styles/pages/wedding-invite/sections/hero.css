@@ -1,7 +1,7 @@
 .section-hero {
     position: relative;
-    min-height: 100vh;
-    padding-bottom: 6vh;
+    /* min-height: 100vh; */
+    padding-bottom: 3vh;
 }
 
 .section-hero .bg-img .bg-date {
@@ -21,7 +21,7 @@
     font-size: 4.2vw;
     transform: rotate(180deg);
     letter-spacing: 1.5vh;
-    color: var(--wi-color-background);
+    color: var(--wi-color-text);
 }
 .section-hero .bg-img .bg-date .bg-date--date {
     font-size: 5vw;
@@ -112,4 +112,32 @@
 }
 .hero-invite-title .invite-title {
     margin: 0 5vw;
+}
+
+
+.section-hero .hero-footer {
+    position: relative;
+    margin-top: 4vh;
+}
+.section-hero .hero-footer .hf-item {
+    position: absolute;
+}
+.hf-item img {
+    width: 100%;
+    filter: var(--wi-filter-heading);
+}
+
+.hf-item.butterfly-h-1 {
+    width: 45vw;
+    left: 25%;
+    top: -2vh;
+    transform: rotate(20deg);
+}
+.hf-item.flower-h-1 {
+    width: 20vw;
+    right: -5%;
+}
+.hf-item.flower-h-2 {
+    width: 20vw;
+    left: -2%;
 }

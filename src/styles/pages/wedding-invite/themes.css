@@ -91,3 +91,21 @@
             invert(28%) sepia(15%) saturate(900%)
             hue-rotate(170deg) brightness(85%) contrast(90%);
 }
+
+[data-theme="burgundy-ivory"] {
+    --wi-color-primary: #FEFCF4;
+    --wi-color-background: #FEFCF4;
+    --wi-color-accent: #DCC3A7;
+
+    --wi-color-text: #72202F;
+    --wi-color-heading: #4c141b;
+
+    --wi-color-surface: #F6EDE8;
+    --wi-color-detail: #D9B7B8;
+    --wi-color-border: #E7D9CC;
+
+    --wi-color-button: #72202F;
+    --wi-color-muted: #947B73;
+
+    --wi-filter-heading: brightness(0) saturate(100%) invert(11%) sepia(36%) saturate(1865%) hue-rotate(302deg) brightness(85%) contrast(105%);
+}

@@ -15,6 +15,7 @@ import PetalEffect from "../ui/ui-elements/pedal-effect";
 import weddingMusic1 from "../../assets/music/ngay-dau-tien.mp3";
 import weddingMusic2 from "../../assets/music/em-oi-sau-nay.mp3";
 import TimelineSection from "./sections/timeline-section";
+import HeroNameSection from "./sections/hero-name-section";
 
 function WeddingInvitePage() {
     const [searchParams] = useSearchParams();
@@ -45,7 +46,7 @@ function WeddingInvitePage() {
         { key: 0, value: 'sage-and-ivory', icon: <SkinFilled style={{color: "#586B5A"}}/> },
         { key: 1, value: 'dusty-rose-and-ivory', icon: <SkinFilled style={{color: "#684C50"}}/> },
         { key: 2, value: 'powder-blue', icon: <SkinFilled style={{color: "#344B60"}}/> },
-        { key: 3, value: 'burgundy', icon: <SkinFilled style={{color: "#790B13"}}/> },
+        { key: 3, value: 'burgundy-ivory', icon: <SkinFilled style={{color: "#790B13"}}/> },
     ]
 
 
@@ -81,6 +82,7 @@ function WeddingInvitePage() {
 
     const sectionsOrder = [
         <HeroSection />,
+        <HeroNameSection guestInfo={guestInfo} />,
         <InvitationSection guestInfo={guestInfo} />,
         <TimelineSection guestInfo={guestInfo} />,
         <StorySection />,
