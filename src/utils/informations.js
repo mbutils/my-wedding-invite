@@ -36,7 +36,7 @@ export const Informations = {
             title: "Nhà gái",
             father: "Phan Văn Đông",
             mother: "Vũ Thị Mai",
-            address: "Xóm 18, Xã Xuân Hồng, Tỉnh Ninh Bình",
+            address: "Xóm 8, Xã Xuân Hồng, Tỉnh Ninh Bình",
             address2: "Xã Xuân Hồng, Tỉnh Ninh Bình",
             location: "https://maps.app.goo.gl/UUM91AoJvxYxDbgM9?g_st=ic",
         },
