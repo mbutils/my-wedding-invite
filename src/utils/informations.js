@@ -27,7 +27,7 @@ export const Informations = {
         ]
     },
 
-    // --------------------------------------------------
+    // ---------------------------------------------------
     Bride: {
         event: "Lễ Vu Quy",
         name: { title: "Cô dâu", fullName: "Phan Lan", img: "/imgs/prewedding/20231227_220314960_iOS.jpg" },
