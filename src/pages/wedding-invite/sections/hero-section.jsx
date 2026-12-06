@@ -40,24 +40,24 @@ function HeroSection() {
 
 
             // title
-            for (let i = 0; i < 3; i++) {
-                gsap.from('.heading .heading-' + i, {
-                    y: -30,
-                    opacity: 0,
-                    duration: 1.2,
-                    delay: delayDef + 0.2 + (i-2)*0.2,
-                    ease: 'sine.out',
-                })
-            }
-            for (let i = 0; i < 5; i++) {
-                gsap.from('.hero-name .date-' + i, {
-                    y: 50,
-                    opacity: 0,
-                    duration: 1.5,
-                    delay: delayDef + 0.2 + (i-2)*0.2,
-                    ease: 'sine.out',
-                })
-            }
+            // for (let i = 0; i < 3; i++) {
+            //     gsap.from('.heading .heading-' + i, {
+            //         y: -30,
+            //         opacity: 0,
+            //         duration: 1.2,
+            //         delay: delayDef + 0.2 + (i-2)*0.2,
+            //         ease: 'sine.out',
+            //     })
+            // }
+            // for (let i = 0; i < 5; i++) {
+            //     gsap.from('.hero-name .date-' + i, {
+            //         y: 50,
+            //         opacity: 0,
+            //         duration: 1.5,
+            //         delay: delayDef + 0.2 + (i-2)*0.2,
+            //         ease: 'sine.out',
+            //     })
+            // }
 
             // gsap.from('.name--groom', {
             //     x: -30,

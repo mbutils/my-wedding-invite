@@ -16,7 +16,7 @@ function TimelineSection(props) {
     useEffect(() => {
         const ctx = gsap.context(() => {
             var flowers = [
-                '.flower-1', '.flower-2', '.flower-3', '.flower-4', '.flower-5', '.flower-6',
+                '.flower-1', '.flower-2', '.flower-3', '.flower-4',
                 '.countdown-img'
             ];
             flowers.forEach(ref => {
@@ -46,7 +46,7 @@ function TimelineSection(props) {
             })
 
             var scrollX = [
-                '.flower-6','.flower-7','.flower-10','.butterfly-1','.countdown-timer .timer-hours'
+                '.flower-7','.butterfly-1','.countdown-timer .timer-hours'
             ];
             scrollX.forEach(ref => {
                 gsap.fromTo(ref,
