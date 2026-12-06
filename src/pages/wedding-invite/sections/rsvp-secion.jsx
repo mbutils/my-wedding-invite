@@ -1,18 +1,22 @@
 import { useEffect, useState } from 'react'
 import gsap from 'gsap'
 import "../../../styles/pages/wedding-invite/sections/hero.css";
-import { Button, InputNumber, Radio } from 'antd';
+import { Button, Input, InputNumber, Radio } from 'antd';
 import TextArea from 'antd/es/input/TextArea';
 import "../../../styles/pages/wedding-invite/sections/rsvp.css";
 import QRModal from './qr-modal';
 import { toDefault } from '../../../utils/UIUtils';
+import RsvpService from '../../../services/rsvpService';
+import RsvpThankModal from './rsvp-thank-modal';
 
 function RsvpSection(props) {
     const {guestInfo} = props;
+    const [guestName, setGuestName] = useState(null);
     const [isAttend, setIsAttend] = useState(1);
     const [wishMessage, setWishMessage] = useState(null);
     const [numAttend, setNumAttend] = useState(1);
     const [openQR, setOpenQR] = useState(false);
+    const [openThank, setOpenThank] = useState(false);
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -75,6 +79,25 @@ function RsvpSection(props) {
         return () => ctx.revert()
     }, []);
 
+    async function confirm() {
+        const req = {
+            guest_id: guestInfo?.id || -1,
+            guest_name: guestName,
+            is_attend: isAttend,
+            num_attend: numAttend,
+            wish_message: wishMessage,
+        }
+        
+        try {
+            const rsvpId = await RsvpService.insertRsvp(req);
+            if (rsvpId) {
+                setOpenThank(true);
+            }
+        } catch(er) {
+            
+        }
+    }
+
     return (
         <section className="section-rsvp">
             <div className='rsvp-title'>
@@ -85,6 +108,16 @@ function RsvpSection(props) {
             </div>
             <div className='rsvp-content ff-roycou-sef'>
                 <div className='title ff-parispro'>Xác nhận tham dự</div>
+                {!guestInfo?.id ? (
+                    <div className='rsvp-group'>
+                        <div className='label'>Tên của bạn:</div>
+                        <Input
+                            placeholder='Anh chị...'
+                            value={guestName}
+                            onChange={e => setGuestName(e.target.value)}
+                        />
+                    </div>
+                ) : null}
                 <div className='rsvp-group'>
                     <div className='label'>Bạn sẽ tham dự chứ?</div>
                     <Radio.Group
@@ -117,7 +150,7 @@ function RsvpSection(props) {
                     />
                 </div>
                 <div className='rsvp-group rsvp-btn'>
-                    <Button type='primary'>Xác nhận</Button>
+                    <Button type='primary' onClick={confirm}>Xác nhận</Button>
                 </div>
             </div>
             <div className='gift-content' onClick={() => setOpenQR(true)}>
@@ -140,6 +173,11 @@ function RsvpSection(props) {
             <QRModal visible={openQR}
                 onClose={() => setOpenQR(false)}
                 defaultQr={guestInfo?.relationship}
+            />
+
+            <RsvpThankModal 
+                visible={openThank}
+                onClose={() => setOpenThank(false)}
             />
         </section>
     )

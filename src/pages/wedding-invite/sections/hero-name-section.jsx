@@ -100,7 +100,7 @@ function HeroNameSection(props) {
             );
             gsap.fromTo('.hero-invite-title-2',
                 {
-                    y: -100,
+                    y: 100,
                     opacity: 0,
                 },
                 UIUtils.toDefault('.hero-title-2 .name--bride', 60)

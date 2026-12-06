@@ -47,6 +47,7 @@
 .section-invitation .greeting {
     text-align: center;
     margin-top: 4vh;
+    padding-bottom: 6vh;
 }
 
 .section-invitation .greeting .couple-images div {
@@ -62,7 +63,7 @@
 }
 .section-invitation .greeting .couple-images .name-2 {
     position: absolute;
-    bottom: 5%;
+    bottom: -5%;
     right: -15%;
     transform: translate(-50%, -50%);
 }
@@ -85,7 +86,7 @@
 }
 .greeting .couple-images .polaroid-img.polaroid-1 {
     left: -1%;
-    top: 45%;
+    top: 50%;
     transform: rotate(-6deg);
 }
 .greeting .couple-images .polaroid-img.polaroid-2 {

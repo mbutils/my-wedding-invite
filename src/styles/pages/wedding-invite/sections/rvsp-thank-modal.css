@@ -1,0 +1,26 @@
+.rvsp-thank-modal .ant-modal-container {
+    background-color: var(--wi-color-surface);
+}
+
+.rvsp-thank-modal .thank-content-rsvp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.rvsp-thank-modal .thank-content-rsvp .thank-img {
+    width: 40vw;
+}
+.rvsp-thank-modal .thank-content-rsvp .thank-img img {
+    width: 100%;
+}
+.rvsp-thank-modal .thank-content-rsvp .thank-msg {
+    text-align: center;
+}
+
+
+.rvsp-thank-modal .ant-modal-footer .ant-btn {
+    width: 100%;
+    background-color: var(--wi-color-button);
+}

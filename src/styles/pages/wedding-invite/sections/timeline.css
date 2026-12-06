@@ -9,6 +9,7 @@
     justify-content: center;
     align-items: center;
     height: 30vh;
+    margin-bottom: 5vh;
 }
 .countdown .countdown-img {
     width: 60vw;
@@ -74,7 +75,7 @@
 
 
 .timeline-section .timeline {
-    padding-bottom: 15vh;
+    padding-bottom: 18vh;
 }
 .timeline-section .timeline-item {
     height: 10vh;
