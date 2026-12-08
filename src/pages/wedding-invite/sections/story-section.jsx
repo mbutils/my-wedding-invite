@@ -121,6 +121,54 @@ function StorySection() {
                     toVisible(ref, 70, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
+
+            gsap.fromTo('.story-3_1',
+                // from
+                {
+                    x: 50,
+                    opacity: 0,
+                },
+                // to
+                toDefault('.story-3_1', 70, +(Math.random() * 1).toFixed(1), 2)
+            )
+            gsap.fromTo('.story-4_1',
+                // from
+                {
+                    x: 50,
+                    opacity: 0,
+                },
+                // to
+                toDefault('.story-4_1', 70, +(Math.random() * 1).toFixed(1), 2)
+            )
+
+            var story5 = [
+                '.story-5 .img-story-5-1', '.story-6 .img-story-6-2'
+            ];
+            story5.forEach(ref => {
+                gsap.fromTo(ref,
+                    // from
+                    {
+                        x: 50,
+                        opacity: 0,
+                    },
+                    // to
+                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                )
+            })
+            var story6 = [
+                '.story-5 .img-story-5-2', '.story-6 .img-story-6-1'
+            ];
+            story6.forEach(ref => {
+                gsap.fromTo(ref,
+                    // from
+                    {
+                        x: -50,
+                        opacity: 0,
+                    },
+                    // to
+                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                )
+            })
         })
     
         return () => ctx.revert()
@@ -134,7 +182,7 @@ function StorySection() {
                 </div>
 
                 <div className='img-story-1'>
-                    <img src="/imgs/prewedding/20261207_044154782_iOS.jpg" />
+                    <img src="/imgs/prewedding/DSC_0735_(2).jpg" />
                 </div>
                 <div className='img-story-2'>
                     <img src="/imgs/prewedding/20261207_045712000_iOS.jpg" />
@@ -176,22 +224,51 @@ function StorySection() {
                 </div>
             </div>
 
+            <div className='story-3_1'>
+                <div className='img-story-3_1-1'>
+                    <img src="/imgs/prewedding/1 2.jpg" />
+                </div>
+            </div>
+
             <div className='story-4'>
-                <div className='story-4-part'>
+                <div className='story-half'>
                     <div className='img-story-4-1'>
                         <img src="/imgs/prewedding/20231228_001101510_iOS.jpg" />
                     </div>
                     <div className='img-story-4-2'>
-                        <img src="/imgs/prewedding/20231227_215419430_iOS.jpg" />
+                        <img src="/imgs/prewedding/20261207_044154782_iOS.jpg" />
                     </div>
                 </div>
-                <div className='story-4-part'>
+                <div className='story-half'>
                     <div className='img-story-4-3'>
                         <img src="/imgs/prewedding/20261206_170355000_iOS.jpg" />
                     </div>
                     <div className='img-story-4-4'>
                         <img src="/imgs/prewedding/20261207_040108000_iOS 1.jpg" />
                     </div>
+                </div>
+            </div>
+
+            <div className='story-4_1'>
+                <div className='img-story-4_1-1'>
+                    <img src="/imgs/prewedding/d_ copy.jpg" />
+                </div>
+            </div>
+
+            <div className='story-5'>
+                <div className='img-story-5-1 story-half'>
+                    <img src="/imgs/prewedding/20261206_154037000_iOS.jpg" />
+                </div>
+                <div className='img-story-5-2 story-half'>
+                    <img src="/imgs/prewedding/DSC_1436_(2).jpg" />
+                </div>
+            </div>
+            <div className='story-6'>
+                <div className='img-story-6-1 story-half'>
+                    <img src="/imgs/prewedding/DSC_9738_(2).jpg" />
+                </div>
+                <div className='img-story-6-2 story-half'>
+                    <img src="/imgs/prewedding/DSC_9811_(2).jpg" />
                 </div>
             </div>
         </section>

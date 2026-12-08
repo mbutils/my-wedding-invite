@@ -1,7 +1,7 @@
 export const Informations = {
     Groom: {
         event: "Lễ Thành Hôn",
-        name: { title: "Chú rể", fullName: "Quốc Huy", img: "/imgs/prewedding/DSC_9764.JPEG" },
+        name: { title: "Chú rể", fullName: "Quốc Huy", img: "/imgs/prewedding/DSC_9764_(2).jpg" },
         logo: "H",
         family: {
             title: "Nhà trai",

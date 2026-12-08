@@ -95,7 +95,7 @@ function HeroSection() {
     return (
         <section className="section-hero">
             <div className='bg-img'>
-                <img src="/imgs/prewedding/20231227_222422640_iOS.jpg" />
+                <img src="/imgs/prewedding/DSC_9362_(2).jpg" />
                 <div className='bg-date'>
                     <div className='bg-date--name ff-brunet'>Ngày Chung Đôi</div>
                     <div className='bg-date--date ff-justsun'>27 . 12 . 2026</div>

@@ -76,13 +76,21 @@
     background-color: var(--wi-color-surface);
 }
 .story-3 img,
-.story-4 img {
+.story-4 img,
+.story-3_1 img,
+.story-4_1 img,
+.story-5 img,
+.story-6 img {
     width: 100%;
 }
 .story-3 .img-story-3-1,
 .story-3 .img-story-3-2,
 .story-4 .img-story-4-2,
-.story-4 .img-story-4-4 {
+.story-4 .img-story-4-4,
+.story-5 .img-story-5-1,
+.story-5 .img-story-5-2,
+.story-6 .img-story-6-1,
+.story-6 .img-story-6-2 {
     padding: 0 0.5vw;
 }
 
@@ -91,6 +99,15 @@
     padding: 0.5vh 0.5vw;
 }
 
-.story-4-part {
+.story-half {
     width: 50%;
+}
+
+.story-3_1,
+.story-4_1,
+.story-5,
+.story-6 {
+    display: flex;
+    padding: 0.5vh 0.5vw;
+    background-color: var(--wi-color-surface);
 }
