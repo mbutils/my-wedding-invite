@@ -131,6 +131,15 @@ function StorySection() {
                 // to
                 toDefault('.story-3_1', 70, +(Math.random() * 1).toFixed(1), 2)
             )
+            gsap.fromTo('.story-txt-3',
+                // from
+                {
+                    x: -50,
+                    opacity: 0,
+                },
+                // to
+                toDefault('.story-txt-3', 70, +(Math.random() * 1).toFixed(1), 2)
+            )
             gsap.fromTo('.story-4_1',
                 // from
                 {
@@ -222,6 +231,10 @@ function StorySection() {
                 <div className='img-story-3-2'>
                     <img src="/imgs/prewedding/1.jpg" />
                 </div>
+            </div>
+
+            <div className='story-txt-3 ff-chukyyustine'>
+                Nắm tay nhau qua những tháng năm
             </div>
 
             <div className='story-3_1'>
