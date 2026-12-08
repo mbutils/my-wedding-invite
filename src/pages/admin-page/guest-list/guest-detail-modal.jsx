@@ -142,21 +142,11 @@ function GuestDetailModal(props) {
                             </Form.Item>
                         </div>
                         <div className="form-row">
-                                {/* <Space.Compact> */}
                             <Form.Item name="phone" label="Số điện thoại" className="form-item">
                                 <Input placeholder="09..." type="number" allowClear/>
                             </Form.Item>
-                                    {/* <Tooltip title="Copy SĐT">
-                                        <Button type="default" icon={<CopyOutlined />} onClick={copyPhone}></Button>
-                                    </Tooltip>
-                                </Space.Compact> */}
                             <Form.Item name="messenger_link" label="Facebook/Messenger" className="form-item">
-                                {/* <Space.Compact> */}
-                                    <Input placeholder="https://..." allowClear/>
-                                    {/* <Tooltip title="Mở link">
-                                        <Button type="default" icon={<FacebookOutlined />} onClick={openLink}></Button>
-                                    </Tooltip>
-                                </Space.Compact> */}
+                                <Input placeholder="https://..." allowClear/>
                             </Form.Item>
                         </div>
                         <div className="form-row">

@@ -17,7 +17,7 @@ function WeddingSeal() {
                     x: "-60vw",
                     y: 0,
                     duration: 3,
-                    delay: 1
+                    delay: 2
                 }
             )
 
@@ -31,7 +31,7 @@ function WeddingSeal() {
                     x: "60vw",
                     y: 0,
                     duration: 3,
-                    delay: 1
+                    delay: 2
                 }
             )
 
@@ -44,7 +44,7 @@ function WeddingSeal() {
                 {
                     opacity: 0,
                     duration: 3,
-                    delay: 2.8
+                    delay: 3.8
                 }
             )
         })

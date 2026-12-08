@@ -36,7 +36,7 @@ function WeddingInvitePage() {
     useEffect(() => {
         const timer = setTimeout(() => {
             setSealVisible(false);
-        }, 5000);
+        }, 6000);
 
         return () => clearTimeout(timer); 
     }, []);

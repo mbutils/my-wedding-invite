@@ -6,7 +6,8 @@ function OnlineInviteModal(props) {
     const {visible, onClose, guestInfo, messageApi} = props;
     const [form] = Form.useForm();
     // const linkTemplate = 'http://localhost:5173?id=';
-    const linkTemplate = 'https://huylanadmin.vercel.app?id=';
+    // const linkTemplate = 'https://huylanadmin.vercel.app?id=';
+    const linkTemplate = 'https://quochuyphanlan.online?id=';
 
     useEffect(() => {
         if (visible) {
