@@ -2,7 +2,6 @@ import { useEffect } from 'react'
 import gsap from 'gsap'
 import "../../../styles/pages/wedding-invite/sections/hero.css";
 import { renderTextElement } from '../../../utils/WeddingUtils';
-import Flower1Ele from '../../ui/ui-elements/flower-1';
 
 function HeroSection() {
     const delayDef = 3;

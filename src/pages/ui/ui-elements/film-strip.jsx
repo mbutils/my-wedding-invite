@@ -5,13 +5,13 @@ import { useLayoutEffect, useRef } from "react";
 const images = [
     "/imgs/prewedding/20260521_093726140_iOS.jpg",
     "/imgs/prewedding/20251116_095531000_iOS.jpg",
-    "/imgs/prewedding/DSC_9016.jpg",
-    "/imgs/prewedding/DSC_9927.jpg",
+    "/imgs/prewedding/20261207_073640054_iOS.jpg",
+    "/imgs/prewedding/20261206_154037000_iOS copy.jpg",
     "/imgs/prewedding/20260521_094809620_iOS.jpg",
     "/imgs/prewedding/2O4A8073.jpg",
     "/imgs/prewedding/20260521_093454340_iOS.jpg",
-    "/imgs/prewedding/DSC_8769.jpg",
-    "/imgs/prewedding/DSC_1791.jpg",
+    "/imgs/prewedding/20261206_042804000_iOS copy.jpg",
+    "/imgs/prewedding/20261207_045712000_iOS.jpg",
 ]
 
 function FilmStrip({classname = ""}) {

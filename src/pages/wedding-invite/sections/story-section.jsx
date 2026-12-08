@@ -134,10 +134,10 @@ function StorySection() {
                 </div>
 
                 <div className='img-story-1'>
-                    <img src="/imgs/prewedding/20231227_221546820_iOS.jpg" />
+                    <img src="/imgs/prewedding/20261207_044154782_iOS.jpg" />
                 </div>
                 <div className='img-story-2'>
-                    <img src="/imgs/prewedding/DSC_0359.jpg" />
+                    <img src="/imgs/prewedding/20261207_045712000_iOS.jpg" />
                 </div>
                 <div className='img-story-3'>
                     <img src="/imgs/prewedding/20231227_215419430_iOS.jpg" />
@@ -179,7 +179,7 @@ function StorySection() {
             <div className='story-4'>
                 <div>
                     <div className='img-story-4-1'>
-                        <img src="/imgs/prewedding/DSC_9927.jpg" />
+                        <img src="/imgs/prewedding/20231228_001101510_iOS.jpg" />
                     </div>
                     <div className='img-story-4-2'>
                         <img src="/imgs/prewedding/20231227_215419430_iOS.jpg" />
@@ -187,10 +187,10 @@ function StorySection() {
                 </div>
                 <div>
                     <div className='img-story-4-3'>
-                        <img src="/imgs/prewedding/DSC_8769.jpg" />
+                        <img src="/imgs/prewedding/20261206_170355000_iOS.jpg" />
                     </div>
                     <div className='img-story-4-4'>
-                        <img src="/imgs/prewedding/DSC_0817.jpg" />
+                        <img src="/imgs/prewedding/20261207_040108000_iOS 1.jpg" />
                     </div>
                 </div>
             </div>

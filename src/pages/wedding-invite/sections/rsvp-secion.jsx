@@ -102,7 +102,7 @@ function RsvpSection(props) {
         <section className="section-rsvp">
             <div className='rsvp-title'>
                 <div className='bg-img'>
-                    <img src="/imgs/prewedding/20231227_215229160_iOS.jpg" />
+                    <img src="/imgs/prewedding/20261207_073640054_iOS.jpg" />
                 </div>
                 <div className='img-title ff-elegantwoman'>Vui lòng xác nhận tham dự<div>để chúng mình chuẩn bị được chu đáo và trọn vẹn.</div><div>Trân trọng!</div></div>
             </div>

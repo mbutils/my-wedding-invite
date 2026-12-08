@@ -24,86 +24,100 @@ function HeroNameSection(props) {
                 delay: 4,
                 ease: 'sine.out',
             })
-            gsap.from('.hn-item.butterfly-v-2', {
-                x: 50,
-                opacity: 0,
-                duration: 3,
-                delay: 5,
-                ease: 'sine.out',
-            });
-            gsap.fromTo( '.hn-item.butterfly-v-1',
+            gsap.fromTo('.hn-item.butterfly-v-2', 
+                {
+                    x: 100,
+                    opacity: 0,
+                },
+                UIUtils.toDefault('.hero-name-content', 20, 2)
+            );
+            gsap.fromTo('.hn-item.butterfly-v-1',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-2', 50, 2)
+                UIUtils.toDefault('.hero-name-content', 50, 6)
             );
 
-            gsap.fromTo(
-                '.hero-name-2 .heading-0, .hero-name-2 .heading-1, .hero-name-2 .heading-2',
-                {
-                    y: -50,
-                    opacity: 0,
-                },
-                {
-                    y: 0,
-                    opacity: 1,
-                    duration: 2,
-                    delay: 4.1,
-                    stagger: 0.2,
-                    ease: 'sine.out',
-                }
-            );
+            var heading = ['.hero-name-2 .heading-0', '.hero-name-2 .heading-1', '.hero-name-2 .heading-2'
+            ];
+            heading.forEach((ref, ind) => {
+                gsap.fromTo(ref,
+                    // from
+                    {
+                        y: -50,
+                        opacity: 0,
+                    },
+                    // to
+                    {
+                        x: 0,
+                        y: 0,
+                        opacity: 1,
+                        duration: 2,
+                        delay: 6 + 0.2*ind,
+                        scrollTrigger: {
+                            trigger: ref,
+                            start: 'top 50%',
+                            toggleActions: "play none none none",
+                        }
+                    }
+                )
+            })
 
-            gsap.from('.hero-name-2 .date-0, .hero-name-2 .date-1, .hero-name-2 .date-2, .hero-name-2 .date-3, .hero-name-2 .date-4', {
-                y: 50,
-                opacity: 0,
-                duration: 2,
-                delay: 4.1,
-                stagger: 0.2,
-                ease: 'sine.out',
-            });
+            var date = ['.hero-name-2 .date-0', '.hero-name-2 .date-1', '.hero-name-2 .date-2',
+                '.hero-name-2 .date-3', '.hero-name-2 .date-4'
+            ];
+            date.forEach((ref, ind) => {
+                gsap.fromTo(ref,
+                    // from
+                    {
+                        y: 50,
+                        opacity: 0,
+                    },
+                    // to
+                    {
+                        x: 0,
+                        y: 0,
+                        opacity: 1,
+                        duration: 2,
+                        delay: 6 + 0.2*ind,
+                        scrollTrigger: {
+                            trigger: ref,
+                            start: 'top 50%',
+                            toggleActions: "play none none none",
+                        }
+                    }
+                )
+            })
+
 
             gsap.fromTo('.hero-title-2 .name--groom',
                 {
                     x: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--groom')
+                UIUtils.toDefault('.hero-title-2 .name--groom', 30)
             );
             gsap.fromTo('.hero-title-2 .name--and',
                 {
-                    scale: 0,
-                    rotation: -180,
+                    y: 100,
                     opacity: 0,
                 },
-                {
-                    scale: 1,
-                    rotation: 0,
-                    opacity: 1,
-                    duration: 1.5,
-                    delay: +(Math.random() * 2).toFixed(1),
-                    ease: 'back.out(1.5)',
-                    scrollTrigger: {
-                        trigger: '.hero-title-2 .name--and',
-                        start: 'top 65%',
-                        toggleActions: "play none none none",
-                    }
-                }
+                UIUtils.toDefault('.hero-title-2 .name--and', 30)
             );
             gsap.fromTo('.hero-title-2 .name--bride',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--bride', 70)
+                UIUtils.toDefault('.hero-title-2 .name--bride', 50)
             );
             gsap.fromTo('.hero-invite-title-2',
                 {
                     y: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--bride', 60)
+                UIUtils.toDefault('.hero-invite-title-2', 60)
             );
 
 
@@ -118,7 +132,7 @@ function HeroNameSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 85, i*0.4)
+                    UIUtils.toDefault(ref, 50, i*0.4)
                 )
             })
             gsap.fromTo('.hn-item.flower-v-3',
@@ -126,7 +140,7 @@ function HeroNameSection(props) {
                     x: 50,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.flower-v-3', 85)
+                UIUtils.toDefault('.hn-item.flower-v-3', 50)
             );
             gsap.fromTo('.hn-item.butterfly-v-3',
                 {
@@ -134,7 +148,7 @@ function HeroNameSection(props) {
                     y: 20,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-3', 90, 2)
+                UIUtils.toDefault('.hn-item.butterfly-v-3', 50, 2)
             );
             gsap.fromTo('.hn-item.butterfly-v-4',
                 {
@@ -142,7 +156,7 @@ function HeroNameSection(props) {
                     y: -80,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-4', 90, 2)
+                UIUtils.toDefault('.hn-item.butterfly-v-4', 50, 2)
             );
         })
     
