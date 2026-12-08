@@ -96,21 +96,21 @@ function HeroNameSection(props) {
                     x: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--groom', 50)
+                UIUtils.toDefault('.hero-title-2 .name--groom', 50, 1)
             );
             gsap.fromTo('.hero-title-2 .name--and',
                 {
                     y: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--and', 70)
+                UIUtils.toDefault('.hero-title-2 .name--and', 70, 1)
             );
             gsap.fromTo('.hero-title-2 .name--bride',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--bride', 60)
+                UIUtils.toDefault('.hero-title-2 .name--bride', 60, 1)
             );
             gsap.fromTo('.hero-invite-title-2',
                 {
@@ -132,7 +132,7 @@ function HeroNameSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 50, i*0.4)
+                    UIUtils.toDefault(ref, 60, i*0.4)
                 )
             })
             gsap.fromTo('.hn-item.flower-v-3',
@@ -140,7 +140,7 @@ function HeroNameSection(props) {
                     x: 50,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.flower-v-3', 50)
+                UIUtils.toDefault('.hn-item.flower-v-3', 60)
             );
             gsap.fromTo('.hn-item.butterfly-v-3',
                 {
@@ -148,7 +148,7 @@ function HeroNameSection(props) {
                     y: 20,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-3', 50, 2)
+                UIUtils.toDefault('.hn-item.butterfly-v-3', 60, 1)
             );
             gsap.fromTo('.hn-item.butterfly-v-4',
                 {
@@ -156,7 +156,7 @@ function HeroNameSection(props) {
                     y: -80,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-4', 50, 2)
+                UIUtils.toDefault('.hn-item.butterfly-v-4', 60, 1.4)
             );
         })
     
