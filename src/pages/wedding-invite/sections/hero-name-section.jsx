@@ -96,21 +96,21 @@ function HeroNameSection(props) {
                     x: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--groom', 30)
+                UIUtils.toDefault('.hero-title-2 .name--groom', 50)
             );
             gsap.fromTo('.hero-title-2 .name--and',
                 {
                     y: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--and', 30)
+                UIUtils.toDefault('.hero-title-2 .name--and', 70)
             );
             gsap.fromTo('.hero-title-2 .name--bride',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--bride', 50)
+                UIUtils.toDefault('.hero-title-2 .name--bride', 60)
             );
             gsap.fromTo('.hero-invite-title-2',
                 {
