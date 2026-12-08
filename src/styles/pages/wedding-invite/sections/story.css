@@ -33,7 +33,7 @@
     left: 50%;
     font-size: 7vw;
     transform: translate(-50%, -50%);
-    color: var(--wi-color-surface);
+    color: var(--wi-color-text);
     width: 100%;
     text-align: center;
 }
@@ -89,4 +89,8 @@
 .story-4 .img-story-4-3,
 .story-4 .img-story-4-1 {
     padding: 0.5vh 0.5vw;
+}
+
+.story-4-part {
+    width: 50%;
 }

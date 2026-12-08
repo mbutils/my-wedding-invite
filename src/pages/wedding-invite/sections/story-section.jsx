@@ -177,7 +177,7 @@ function StorySection() {
             </div>
 
             <div className='story-4'>
-                <div>
+                <div className='story-4-part'>
                     <div className='img-story-4-1'>
                         <img src="/imgs/prewedding/20231228_001101510_iOS.jpg" />
                     </div>
@@ -185,7 +185,7 @@ function StorySection() {
                         <img src="/imgs/prewedding/20231227_215419430_iOS.jpg" />
                     </div>
                 </div>
-                <div>
+                <div className='story-4-part'>
                     <div className='img-story-4-3'>
                         <img src="/imgs/prewedding/20261206_170355000_iOS.jpg" />
                     </div>
