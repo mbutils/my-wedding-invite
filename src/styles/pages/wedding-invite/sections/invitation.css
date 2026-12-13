@@ -28,6 +28,15 @@
     color: var(--wi-color-heading);
 }
 
+.invite-guest .invite-logo {
+    width: 20%;
+    margin-bottom: 3vh;
+}
+.invite-guest .invite-logo img {
+    width: 100%;
+    filter: var(--wi-filter-heading);
+}
+
 .section-invitation .family-info {
     display: flex;
     align-items: center;
@@ -104,6 +113,7 @@
     flex-direction: column;
     align-items: center;
     margin-top: 4%;
+    margin-bottom: 4vh;
 }
 
 .wedding-program .address {
@@ -149,4 +159,38 @@
     text-align: center;
     color: var(--wi-color-detail);
     font-size: 3.5vw;
+}
+
+
+
+
+
+
+.section-invitation .iv-element {
+    position: absolute;
+    width: 14vw;
+}
+.iv-element img {
+    width: 100%;
+    filter: var(--wi-filter-heading)
+}
+
+.iv-element.iv-flower-1 {
+    top: 20vh;
+    left: 38%;
+}
+.iv-element.iv-flower-2 {
+    width: 12vw;
+    bottom: -15vh;
+    right: 0%;
+}
+.iv-element.iv-flower-3 {
+    bottom: -1vh;
+    left: 0%;
+    transform: rotate(-28deg);
+}
+.iv-element.iv-flower-4 {
+    width: 15vw;
+    bottom: 25vh;
+    right: -5%;
 }
