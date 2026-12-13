@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import "../../../styles/pages/wedding-invite/sections/timeline.css";
 import * as UIUtils from "../../../utils/UIUtils";
 import gsap from "gsap";
+import LazyImage from "../../ui/ui-elements/lazy-image";
 
 
 function TimelineSection(props) {
@@ -133,7 +134,7 @@ function TimelineSection(props) {
         <section className='timeline-section'>
             <div className='countdown'>
                 <div className='countdown-img'>
-                    <img src={`/imgs/ui/vintage frame black line_13022485.png`} alt="Frame countdown" />
+                    <LazyImage src={`/imgs/ui/vintage frame black line_13022485.webp`} alt="Frame countdown" />
                 </div>
                 <div className='countdown-timer'>
                     <div className='title ff-seiston'>Còn lại</div>
@@ -153,7 +154,7 @@ function TimelineSection(props) {
                     <div className={`timeline-item ff-kedanty timeline-item-${index}`} key={index}>
                         <div className='timeline-time'>{item.time}</div>
                         <div className='timeline-activity'>
-                            <img src={item.img} alt={item.activity} className={`timeline-img-${index}`} />
+                            <LazyImage src={item.img} alt={item.activity} className={`timeline-img-${index}`} />
                             <div className='timeline-activity-text'>{item.activity}</div>
                         </div>
                     </div>
@@ -161,47 +162,33 @@ function TimelineSection(props) {
             </div>
 
             <div className={`element flower-1`}>
-                <img src={`/imgs/ui/flower-1.png`} alt="Flower 1" />
+                <LazyImage src={`/imgs/ui/flower-1.webp`} alt="Flower 1" />
             </div>
             <div className={`element flower-2`}>
-                <img src={`/imgs/ui/flower-4.png`} alt="Flower 2" />
+                <LazyImage src={`/imgs/ui/flower-4.webp`} alt="Flower 2" />
             </div>
             <div className={`element flower-3`}>
-                <img src={`/imgs/ui/flower-5.png`} alt="Flower 3" />
+                <LazyImage src={`/imgs/ui/flower-5.webp`} alt="Flower 3" />
             </div>
             <div className={`element flower-4`}>
-                <img src={`/imgs/ui/flower-7.png`} alt="Flower 4" />
+                <LazyImage src={`/imgs/ui/flower-7.webp`} alt="Flower 4" />
             </div>
-            {/* <div className={`element flower-5`}>
-                <img src={`/imgs/ui/flower-9.png`} alt="Flower 5" />
-            </div>
-            <div className={`element flower-6`}>
-                <img src={`/imgs/ui/flower-10.png`} alt="Flower 6" />
-            </div> */}
+
             <div className={`element flower-7`}>
-                <img src={`/imgs/ui/grass-1.png`} alt="Flower 7" />
+                <LazyImage src={`/imgs/ui/grass-1.webp`} alt="Flower 7" />
             </div>
             <div className={`element flower-8`}>
-                <img src={`/imgs/ui/grass-2.png`} alt="Flower 8" />
+                <LazyImage src={`/imgs/ui/grass-2.webp`} alt="Flower 8" />
             </div>
             <div className={`element flower-9`}>
-                <img src={`/imgs/ui/grass-6.png`} alt="Flower 9" />
+                <LazyImage src={`/imgs/ui/grass-6.webp`} alt="Flower 9" />
             </div>
-            {/* <div className={`element flower-10`}>
-                <img src={`/imgs/ui/grass-6.png`} alt="Flower 10" />
-            </div>
-            <div className={`element flower-11`}>
-                <img src={`/imgs/ui/grass-3.png`} alt="Flower 11" />
-            </div>
-            <div className={`element flower-12`}>
-                <img src={`/imgs/ui/grass-8.png`} alt="Flower 12" />
-            </div> */}
 
             <div className={`element butterfly-1`}>
-                <img src={`/imgs/ui/butterfly-1.png`} alt="Butterfly 1" />
+                <LazyImage src={`/imgs/ui/butterfly-1.webp`} alt="Butterfly 1" />
             </div>
             <div className={`element butterfly-2`}>
-                <img src={`/imgs/ui/butterfly-2.png`} alt="Butterfly 2" />
+                <LazyImage src={`/imgs/ui/butterfly-2.webp`} alt="Butterfly 2" />
             </div>
         </section>
     );

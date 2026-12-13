@@ -28,8 +28,12 @@
     position: absolute;
     top: 60%;
 }
+.section-hero .bg-img {
+    height: 90%;
+}
 .section-hero .bg-img img {
     width: 100%;
+    height: fit-content;
     z-index: -1;
 }
 

@@ -1,17 +1,18 @@
 import gsap from "gsap";
 import "../../../styles/ui/film-strip.css";
 import { useLayoutEffect, useRef } from "react";
+import LazyImage from "./lazy-image";
 
 const images = [
-    "/imgs/prewedding/20260521_093726140_iOS.jpg",
-    "/imgs/prewedding/20251116_095531000_iOS.jpg",
-    "/imgs/prewedding/20261207_073640054_iOS.jpg",
-    "/imgs/prewedding/20261206_154037000_iOS copy.jpg",
-    "/imgs/prewedding/20260521_094809620_iOS.jpg",
-    "/imgs/prewedding/2O4A8073.jpg",
-    "/imgs/prewedding/20260521_093454340_iOS.jpg",
-    "/imgs/prewedding/20261206_042804000_iOS copy.jpg",
-    "/imgs/prewedding/20261207_045712000_iOS.jpg",
+    "/imgs/prewedding/20260521_093726140_iOS.webp",
+    "/imgs/prewedding/20251116_095531000_iOS.webp",
+    "/imgs/prewedding/20261207_073640054_iOS.webp",
+    "/imgs/prewedding/20261206_154037000_iOS copy.webp",
+    "/imgs/prewedding/20260521_094809620_iOS.webp",
+    "/imgs/prewedding/2O4A8073.webp",
+    "/imgs/prewedding/20260521_093454340_iOS.webp",
+    "/imgs/prewedding/20261206_042804000_iOS copy.webp",
+    "/imgs/prewedding/20261207_045712000_iOS.webp",
 ]
 
 function FilmStrip({classname = ""}) {
@@ -126,7 +127,7 @@ function FilmStrip({classname = ""}) {
                     >
                         {images.map((src, index) => (
                             <div className="film-frame" key={index}>
-                                <img src={src} alt="" draggable="false" />
+                                <LazyImage src={src} draggable="false" />
                             </div>
                         ))}
                     </div>

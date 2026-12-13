@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import "../../../styles/ui/wedding-seal.css";
 import { toDefault } from "../../../utils/UIUtils";
 import gsap from "gsap";
+import LazyImage from "./lazy-image";
 
 
 function WeddingSeal() {
@@ -55,14 +56,20 @@ function WeddingSeal() {
     return (
         <div className="wedding-seal">
             <div className="wedding-seal__left">
-                <img src="/imgs/ui/IMG_1374.JPG" />
+                <LazyImage src="/imgs/ui/IMG_1374.webp"
+                    priority={true}
+                />
             </div>
             <div className="wedding-seal__right">
                 <div className="wedding-seal__right_gate">
-                    <img src="/imgs/ui/IMG_1375.jpg" />
+                    <LazyImage src="/imgs/ui/IMG_1375.webp"
+                        priority={true}
+                    />
                 </div>
                 <div className="wedding-seal__center">
-                    <img src="/imgs/ui/IMG_1376.png" />
+                    <LazyImage src="/imgs/ui/IMG_1376.webp"
+                        priority={true}
+                    />
                 </div>
             </div>
         </div>

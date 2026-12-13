@@ -3,9 +3,9 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import "../../../styles/ui/pedal-effect.css";
 
-import petal1 from "/imgs/ui/petal-1.png";
-import petal2 from "/imgs/ui/petal-2.png";
-import petal3 from "/imgs/ui/petal-3.png";
+import petal1 from "/imgs/ui/petal-1.webp";
+import petal2 from "/imgs/ui/petal-2.webp";
+import petal3 from "/imgs/ui/petal-3.webp";
 
 const PETALS = [petal1, petal2, petal3];
 

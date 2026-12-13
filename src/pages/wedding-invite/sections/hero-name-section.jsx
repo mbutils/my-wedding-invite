@@ -3,6 +3,7 @@ import "../../../styles/pages/wedding-invite/sections/hero-name.css";
 import gsap from "gsap";
 import { renderTextElement } from "../../../utils/WeddingUtils";
 import * as UIUtils from "../../../utils/UIUtils";
+import LazyImage from "../../ui/ui-elements/lazy-image";
 
 
 function HeroNameSection(props) {
@@ -29,14 +30,14 @@ function HeroNameSection(props) {
                     x: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-name-content', 20, 2)
+                UIUtils.toDefault('.hero-name-content', 50)
             );
             gsap.fromTo('.hn-item.butterfly-v-1',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-name-content', 50, 6)
+                UIUtils.toDefault('.hero-name-content', 60)
             );
 
             var heading = ['.hero-name-2 .heading-0', '.hero-name-2 .heading-1', '.hero-name-2 .heading-2'
@@ -54,10 +55,10 @@ function HeroNameSection(props) {
                         y: 0,
                         opacity: 1,
                         duration: 2,
-                        delay: 6 + 0.2*ind,
+                        delay: 0.2*ind,
                         scrollTrigger: {
                             trigger: ref,
-                            start: 'top 50%',
+                            start: 'top 70%',
                             toggleActions: "play none none none",
                         }
                     }
@@ -80,10 +81,10 @@ function HeroNameSection(props) {
                         y: 0,
                         opacity: 1,
                         duration: 2,
-                        delay: 6 + 0.2*ind,
+                        delay: 0.2*ind,
                         scrollTrigger: {
                             trigger: ref,
-                            start: 'top 50%',
+                            start: 'top 70%',
                             toggleActions: "play none none none",
                         }
                     }
@@ -96,28 +97,28 @@ function HeroNameSection(props) {
                     x: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--groom', 50, 1)
+                UIUtils.toDefault('.hero-title-2 .name--groom', 80)
             );
             gsap.fromTo('.hero-title-2 .name--and',
                 {
                     y: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--and', 70, 1)
+                UIUtils.toDefault('.hero-title-2 .name--and', 85, 0.4)
             );
             gsap.fromTo('.hero-title-2 .name--bride',
                 {
                     x: -100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-title-2 .name--bride', 60, 1)
+                UIUtils.toDefault('.hero-title-2 .name--bride', 90, 0.4)
             );
             gsap.fromTo('.hero-invite-title-2',
                 {
                     y: 100,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hero-invite-title-2', 60)
+                UIUtils.toDefault('.hero-invite-title-2', 90)
             );
 
 
@@ -132,7 +133,7 @@ function HeroNameSection(props) {
                         opacity: 0,
                     },
                     // to
-                    UIUtils.toDefault(ref, 60, i*0.4)
+                    UIUtils.toDefault(ref, 90, i*0.4)
                 )
             })
             gsap.fromTo('.hn-item.flower-v-3',
@@ -140,7 +141,7 @@ function HeroNameSection(props) {
                     x: 50,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.flower-v-3', 60)
+                UIUtils.toDefault('.hn-item.flower-v-3', 90)
             );
             gsap.fromTo('.hn-item.butterfly-v-3',
                 {
@@ -148,7 +149,7 @@ function HeroNameSection(props) {
                     y: 20,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-3', 60, 1)
+                UIUtils.toDefault('.hn-item.butterfly-v-3', 95, 0.8)
             );
             gsap.fromTo('.hn-item.butterfly-v-4',
                 {
@@ -156,7 +157,7 @@ function HeroNameSection(props) {
                     y: -80,
                     opacity: 0,
                 },
-                UIUtils.toDefault('.hn-item.butterfly-v-4', 60, 1.4)
+                UIUtils.toDefault('.hn-item.butterfly-v-4', 95, 0.4)
             );
         })
     
@@ -167,6 +168,9 @@ function HeroNameSection(props) {
         <>
             <section className="hero-name-section">
                 <div className="hero-name-content">
+                    <div className='hero-name-bg'>
+                        <LazyImage src="/imgs/ui/IMG_1542.webp" alt="hero-name-bg" />
+                    </div>
                     <div className="hero-name-2">
                         <div className='heading ff-spen'>
                             {renderTextElement("Về một nhà", "heading")}
@@ -191,39 +195,33 @@ function HeroNameSection(props) {
                 
                 <div className='hero-name-frame'>
                     <div className='hn-item corner-1'>
-                        <img src="/imgs/ui/IMG_1403 2.png" alt="Corner 1" />
+                        <LazyImage src="/imgs/ui/IMG_1403 2.webp" alt="Corner 1" />
                     </div>
                     <div className='hn-item corner-2'>
-                        <img src="/imgs/ui/IMG_1403.png" alt="Corner 2" />
+                        <LazyImage src="/imgs/ui/IMG_1403.webp" alt="Corner 2" />
                     </div>
-                    {/* <div className='hn-item center-frame-1'>
-                        <img src="/imgs/ui/IMG_1398.png" alt="Center frame 1" />
-                    </div>
-                    <div className='hn-item center-frame-2'>
-                        <img src="/imgs/ui/IMG_1404.png" alt="Center frame 2" />
-                    </div> */}
 
                     <div className='hn-item butterfly-v-1'>
-                        <img src="/imgs/ui/IMG_1406.png" alt="Butterfly 1" />
+                        <LazyImage src="/imgs/ui/IMG_1406.webp" alt="Butterfly 1" />
                     </div>
                     <div className='hn-item butterfly-v-2'>
-                        <img src="/imgs/ui/IMG_1407.png" alt="Butterfly 2" />
+                        <LazyImage src="/imgs/ui/IMG_1407.webp" alt="Butterfly 2" />
                     </div>
                     <div className='hn-item butterfly-v-3'>
-                        <img src="/imgs/ui/IMG_1408.png" alt="Butterfly 3" />
+                        <LazyImage src="/imgs/ui/IMG_1408.webp" alt="Butterfly 3" />
                     </div>
                     <div className='hn-item butterfly-v-4'>
-                        <img src="/imgs/ui/IMG_1409.png" alt="Butterfly 4" />
+                        <LazyImage src="/imgs/ui/IMG_1409.webp" alt="Butterfly 4" />
                     </div>
 
                     <div className='hn-item flower-v-1'>
-                        <img src="/imgs/ui/IMG_1399.png" alt="Flower 1" />
+                        <LazyImage src="/imgs/ui/IMG_1399.webp" alt="Flower 1" />
                     </div>
                     <div className='hn-item flower-v-2'>
-                        <img src="/imgs/ui/IMG_1393.png" alt="Flower 2" />
+                        <LazyImage src="/imgs/ui/IMG_1393.webp" alt="Flower 2" />
                     </div>
                     <div className='hn-item flower-v-3'>
-                        <img src="/imgs/ui/IMG_1392.png" alt="Flower 3" />
+                        <LazyImage src="/imgs/ui/IMG_1392.webp" alt="Flower 3" />
                     </div>
                 </div>
             </section>

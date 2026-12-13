@@ -16,6 +16,7 @@ import weddingMusic1 from "../../assets/music/ngay-dau-tien.mp3";
 import weddingMusic2 from "../../assets/music/em-oi-sau-nay.mp3";
 import TimelineSection from "./sections/timeline-section";
 import HeroNameSection from "./sections/hero-name-section";
+import DeferredSection from "./sections/deferred-section";
 
 function WeddingInvitePage() {
     const [searchParams] = useSearchParams();
@@ -88,6 +89,14 @@ function WeddingInvitePage() {
         <StorySection />,
         <RsvpSection guestInfo={guestInfo} />,
     ]
+    const sections = [
+        HeroSection,
+        HeroNameSection,
+        InvitationSection,
+        TimelineSection,
+        StorySection,
+        RsvpSection,
+    ]
 
     function changeTheme(t) {
         setTheme(t.key);
@@ -121,8 +130,8 @@ function WeddingInvitePage() {
                 shape="circle"
                 onClick={toggleMute}
                 style={{ insetInlineEnd: 24 }}
-                icon={!mute ? <img style={{width:"6vw"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
-                        : <img style={{width:"6vw"}} src="/imgs/ui/mute.png" />}
+                icon={!mute ? <img style={{width:"20px"}} src="/imgs/ui/wired-gradient-43-music-note-double-hover-bounce.gif" />
+                        : <img style={{width:"20px"}} src="/imgs/ui/mute.webp" />}
             />
             <FloatButton.Group
                 trigger="click"
@@ -136,9 +145,14 @@ function WeddingInvitePage() {
                 ))}
             </FloatButton.Group>
 
-            {sectionsOrder.map((section, ind) => (
+            {sections.map((section, ind) => (
                 <div className="section-wrapper" key={ind}>
-                    {section}
+                    {/* {section} */}
+                    <DeferredSection
+                        component={section}
+                        minHeight={1200}
+                        guestInfo={guestInfo}
+                    />
                 </div>
             ))}
         </div>
