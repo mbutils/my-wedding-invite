@@ -6,8 +6,8 @@ import { DownloadOutlined } from "@ant-design/icons";
 function QRModal(props) {
     const {visible, onClose, defaultQr} = props;
     const grOptions = [
-        {value: 0, label: "Chú rể", img: "/imgs/ui/qr_quoc_huy.jpeg"},
-        {value: 1, label: "Cô dâu", img: "/imgs/ui/qr_phan_lan.jpeg"},
+        {value: 0, label: "Chú rể", img: "/imgs/ui/qr_quoc_huy.webp"},
+        {value: 1, label: "Cô dâu", img: "/imgs/ui/qr_phan_lan.webp"},
     ]
     const [qrChoose, setQrChoose] = useState(0);
 
@@ -28,8 +28,7 @@ function QRModal(props) {
             className="qr-modal"
         >
             <div className='qr-img'>
-                <img src={grOptions[qrChoose].img} />
-                {/* <DownloadOutlined className="download-btn" onClick={downloadQr}/> */}
+                <img src={grOptions[qrChoose].img} alt="" />
             </div>
             <div className="choose-qr">
                 <span className="label">Gửi quà cho:</span>
