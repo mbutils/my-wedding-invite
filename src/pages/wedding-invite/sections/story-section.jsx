@@ -47,7 +47,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toVisible('.story-txt-1', 50, 4, 2)
+                toVisible('.story-txt-1', 60, 0, 2)
             )
 
 
@@ -83,11 +83,11 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 80, +(Math.random() * 1).toFixed(1), 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var story2b = [
-                '.img-story-2-2', '.img-story-4-1', '.img-story-4-3'
+                '.img-story-2-2', '.img-story-4-1', '.img-story-4-3', '.img-story-4-5'
             ];
             story2b.forEach(ref => {
                 gsap.fromTo(ref,
@@ -97,7 +97,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var story2c = [
@@ -110,7 +110,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toVisible(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
 
@@ -121,7 +121,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-3_1', 70, +(Math.random() * 1).toFixed(1), 2)
+                toDefault('.story-3_1', 60, +(Math.random() * 1).toFixed(1), 2)
             )
             gsap.fromTo('.story-txt-3',
                 // from
@@ -130,7 +130,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-txt-3', 70, +(Math.random() * 1).toFixed(1), 2)
+                toDefault('.story-txt-3', 60, +(Math.random() * 1).toFixed(1), 2)
             )
             gsap.fromTo('.story-4_1',
                 // from
@@ -139,7 +139,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-4_1', 70, +(Math.random() * 1).toFixed(1), 2)
+                toDefault('.story-4_1', 60, +(Math.random() * 1).toFixed(1), 2)
             )
 
             var story5 = [
@@ -153,7 +153,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var story6 = [
@@ -167,7 +167,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 70, +(Math.random() * 1).toFixed(1), 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
         })
@@ -250,12 +250,15 @@ function StorySection() {
                         <LazyImage src="/imgs/prewedding/20231228_001101510_iOS.webp" alt="img-story-4-1" />
                     </div>
                     <div className='img-story-4-2'>
-                        <LazyImage src="/imgs/prewedding/20261207_044154782_iOS.webp" alt="img-story-4-2" />
+                        <LazyImage src="/imgs/prewedding/20261209_083826000_iOS.webp" alt="img-story-4-2" />
+                    </div>
+                    <div className='img-story-4-5'>
+                        <LazyImage src="/imgs/prewedding/The Beginning.webp" alt="img-story-4-5" />
                     </div>
                 </div>
                 <div className='story-half'>
                     <div className='img-story-4-3'>
-                        <LazyImage src="/imgs/prewedding/20261206_170355000_iOS.webp" alt="img-story-4-3" />
+                        <LazyImage src="/imgs/prewedding/20261207_050458000_iOS.webp" alt="img-story-4-3" />
                     </div>
                     <div className='img-story-4-4'>
                         <LazyImage src="/imgs/prewedding/20261207_040108000_iOS 1.webp" alt="img-story-4-4" />

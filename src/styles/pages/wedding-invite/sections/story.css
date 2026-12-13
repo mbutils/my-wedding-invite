@@ -4,9 +4,11 @@
 
 .section-story .story-1 {
     position: relative;
+    min-height: 85vh;
 }
 .story-1 .bg-img-story-1 img {
     width: 100%;
+    object-fit: cover;
     position: relative;
 }
 .story-1 .story-1-inside {
@@ -90,7 +92,8 @@
 }
 
 .story-4 .img-story-4-3,
-.story-4 .img-story-4-1 {
+.story-4 .img-story-4-1,
+.story-4 .img-story-4-5 {
     padding: 0.5vh 0.5vw;
 }
 
