@@ -33,7 +33,7 @@
 }
 .section-hero .bg-img img {
     width: 100%;
-    height: fit-content;
+    object-fit: cover;
     z-index: -1;
 }
 
