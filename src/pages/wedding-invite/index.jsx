@@ -53,7 +53,10 @@ function WeddingInvitePage() {
 
     async function init() {
         const id = searchParams.get('id');
-        if (!id) return;
+        if (!id) {
+            changeTheme(themes[3]);
+            return;
+        }
 
         const guest = await GuestListService.getByLink(id);
         console.log('id', id, guest);
