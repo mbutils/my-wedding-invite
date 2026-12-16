@@ -42,7 +42,6 @@ function GuestList() {
     async function reload() {
         setLoading(true);
         const res = await GuestListService.searchGuests(searchInfo);
-        console.log("search guest",res);
         setLoading(false);
         setGuestData({
             ...res,
