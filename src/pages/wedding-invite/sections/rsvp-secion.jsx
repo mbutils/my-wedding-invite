@@ -12,12 +12,14 @@ import RsvpThankModal from './rsvp-thank-modal';
 function RsvpSection(props) {
     const {guestInfo} = props;
     const [guestName, setGuestName] = useState(null);
+    const [guestOf, setGuestOf] = useState(1);
     const [isAttend, setIsAttend] = useState(1);
     const [wishMessage, setWishMessage] = useState(null);
     const [numAttend, setNumAttend] = useState(1);
     const [openQR, setOpenQR] = useState(false);
     const [openThank, setOpenThank] = useState(false);
     const [loading, setLoading] = useState(false);
+
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -83,6 +85,7 @@ function RsvpSection(props) {
     async function confirm() {
         const req = {
             guest_id: guestInfo?.id || -1,
+            relationship_anonymous: guestInfo?.id ? null : guestOf,
             guest_name: guestName,
             is_attend: isAttend,
             num_attend: numAttend,
@@ -110,7 +113,7 @@ function RsvpSection(props) {
             </div>
             <div className='rsvp-content ff-roycou-sef'>
                 <div className='title ff-parispro'>Xác nhận tham dự</div>
-                {!guestInfo?.id ? (
+                {!guestInfo?.id ? (<>
                     <div className='rsvp-group'>
                         <div className='label'>Tên của bạn:</div>
                         <Input
@@ -119,7 +122,19 @@ function RsvpSection(props) {
                             onChange={e => setGuestName(e.target.value)}
                         />
                     </div>
-                ) : null}
+                    <div className='rsvp-group'>
+                        <div className='label'>Bạn là khách của:</div>
+                        <Radio.Group
+                            onChange={(e) => setGuestOf(e.target.value)}
+                            value={guestOf}
+                            className='anonymous-guest-of'
+                            options={[
+                                {value: 1, label: "Chú rể"},
+                                {value: 2, label: "Cô dâu"},
+                            ]}
+                        ></Radio.Group>
+                    </div>
+                </>) : null}
                 <div className='rsvp-group'>
                     <div className='label'>Bạn sẽ tham dự chứ?</div>
                     <Radio.Group
@@ -147,6 +162,7 @@ function RsvpSection(props) {
                     <div className='label'>Lời chúc phúc:</div>
                     <TextArea autoSize={{ minRows: 2, maxRows: 6 }}
                         placeholder='Trăm năm hạnh phúc'
+                        maxLength={2000}
                         value={wishMessage}
                         onChange={e => setWishMessage(e.target.value)}
                     />

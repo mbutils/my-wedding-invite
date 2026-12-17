@@ -92,6 +92,9 @@
     background-color: var(--wi-color-button);
     color: var(--wi-color-surface);
 }
+.rsvp-content .rsvp-group .anonymous-guest-of .ant-radio-wrapper {
+    margin-right: 1vw;
+}
 
 
 .section-rsvp .gift-content {

@@ -7,8 +7,8 @@ function RsvpInfo(props) {
     const {data, onShowDetail} = props;
 
     return (
-        <div className="rsvp-info-container">
-            <div className="top-info" onClick={onShowDetail}>
+        <div className="rsvp-info-container" onClick={onShowDetail}>
+            <div className="top-info">
                 <div className="guest-name">
                     <div className="name">{data?.guest_name}</div>
 
@@ -27,8 +27,10 @@ function RsvpInfo(props) {
                     )}
 
                     <div className="more-info">
-                        <Tag variant="filled" className="me-1"><TeamOutlined /> {data.total_invite}</Tag>
-                        <Tag variant="filled" color="blue" className="me-1">{data.group_name_txt}</Tag>
+                        {data.total_invite
+                        ? (<Tag variant="filled" className="me-1"><TeamOutlined /> {data.total_invite}</Tag>)
+                        : null}
+                        <Tag variant="filled" color="blue" className="me-1">{data.group_name_txt || "Ẩn danh"}</Tag>
                         {data.sub_group
                         ? (<Tag variant="outlined" className="me-1">{data.sub_group}</Tag>)
                         : null}

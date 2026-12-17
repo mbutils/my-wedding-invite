@@ -31,8 +31,15 @@
     color: #949494;
 }
 .rsvp-info-container .guest-message {
-    overflow-y: auto;
+    /* overflow: hidden;
     max-height: 70px;
+    text-overflow: ellipsis; */
+    /* white-space: nowrap; */
+    overflow: hidden;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
 }
 
 
