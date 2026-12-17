@@ -96,7 +96,7 @@ function HeroSection() {
         <section className="section-hero">
             <div className='bg-img'>
                 <LazyImage src="/imgs/prewedding/DSC_9362_(2).jpg"
-                    priority={true}
+                    priority={true} viewOrigin={true}
                 />
                 <div className='bg-date'>
                     <div className='bg-date--name ff-brunet'>Ngày Chung Đôi</div>

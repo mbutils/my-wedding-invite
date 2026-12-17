@@ -6,7 +6,7 @@ function PolaroidImg({img, classname = ""}) {
     return (
         <>
             <div className={'polaroid-img ' + classname}>
-                <LazyImage src={img} />
+                <LazyImage src={img}  viewOrigin={true}/>
             </div>
         </>
     )

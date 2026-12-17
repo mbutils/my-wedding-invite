@@ -3,8 +3,8 @@ import sharp from "sharp";
 import fs from "node:fs/promises";
 import path from "node:path";
 
-const INPUT_DIR = "../imgs/prewedding";
-const OUTPUT_DIR = "../imgs/prewedding";
+const INPUT_DIR = "../imgs/ui";
+const OUTPUT_DIR = "../imgs/ui";
 
 async function optimize() {
   const files = await fs.readdir(INPUT_DIR);

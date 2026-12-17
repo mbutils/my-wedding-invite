@@ -1,0 +1,11 @@
+.image-modal.ant-modal {
+    width: 95% !important;
+}
+.image-modal .ant-modal-container {
+    padding: 0 !important;
+    background: transparent;
+    box-shadow: none;
+}
+.image-modal .ant-modal-body {
+    text-align: center;
+}

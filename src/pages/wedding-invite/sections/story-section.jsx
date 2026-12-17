@@ -38,7 +38,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1) + 1, 2)
+                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1) + 1, 1)
                 )
             })
             gsap.fromTo('.story-txt-1',
@@ -83,7 +83,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var story2b = [
@@ -97,7 +97,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
             var story2c = [
@@ -107,10 +107,11 @@ function StorySection() {
                 gsap.fromTo(ref,
                     // from
                     {
+                        y: 50,
                         opacity: 0,
                     },
                     // to
-                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1), 2)
                 )
             })
 
@@ -121,7 +122,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-3_1', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                toDefault('.story-3_1', 60, +(Math.random() * 1).toFixed(1), 2)
             )
             gsap.fromTo('.story-txt-3',
                 // from
@@ -130,7 +131,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-txt-3', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                toDefault('.story-txt-3', 60, +(Math.random() * 1).toFixed(1), 2)
             )
             gsap.fromTo('.story-4_1',
                 // from
@@ -139,11 +140,11 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-4_1', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
+                toDefault('.story-4_1', 60, +(Math.random() * 1).toFixed(1), 2)
             )
 
             var story5 = [
-                '.story-5 .img-story-5-1', '.story-6 .img-story-6-2'
+                '.img-story-5-1', '.img-story-6-2'
             ];
             story5.forEach(ref => {
                 gsap.fromTo(ref,
@@ -153,11 +154,11 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 1)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 1, 2)
                 )
             })
             var story6 = [
-                '.story-5 .img-story-5-2', '.story-6 .img-story-6-1'
+                '.img-story-5-2', '.img-story-6-1'
             ];
             story6.forEach(ref => {
                 gsap.fromTo(ref,
@@ -167,7 +168,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 1)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 1.5, 2)
                 )
             })
         })
@@ -185,18 +186,18 @@ function StorySection() {
                 <div className='story-1-inside'>
                     <div className='story-half'>
                         <div className='img-story-1'>
-                            <LazyImage src="/imgs/prewedding/DSC_0735_(2).webp" alt="img-story-1" />
+                            <LazyImage src="/imgs/prewedding/DSC_0735_(2).webp" alt="img-story-1" viewOrigin={true} />
                         </div>
                         <div className='img-story-2'>
-                            <LazyImage src="/imgs/prewedding/20261209_084641000_iOS.webp" alt="img-story-2" />
+                            <LazyImage src="/imgs/prewedding/20261209_084641000_iOS.webp" alt="img-story-2" viewOrigin={true} />
                         </div>
                     </div>
                     <div className='story-half'>
                         <div className='img-story-3'>
-                            <LazyImage src="/imgs/prewedding/20261207_045712000_iOS.webp" alt="img-story-3" />
+                            <LazyImage src="/imgs/prewedding/20261207_045712000_iOS.webp" alt="img-story-3" viewOrigin={true} />
                         </div>
                         <div className='img-story-4'>
-                            <LazyImage src="/imgs/prewedding/20261209_091045899_iOS.webp" alt="img-story-4" />
+                            <LazyImage src="/imgs/prewedding/20261209_091045899_iOS.webp" alt="img-story-4" viewOrigin={true} />
                         </div>
                     </div>
                 </div>
@@ -213,24 +214,24 @@ function StorySection() {
 
             <div className='story-2'>
                 <div className='img-story-2-1'>
-                    <LazyImage src="/imgs/prewedding/2O4A8415.webp" alt="img-story-2-1" />
+                    <LazyImage src="/imgs/prewedding/2O4A8415.webp" alt="img-story-2-1" viewOrigin={true} />
                 </div>
                 <div>
                     <div className='img-story-2-2'>
-                        <LazyImage src="/imgs/prewedding/20251116_095531000_iOS.webp" alt="img-story-2-2" />
+                        <LazyImage src="/imgs/prewedding/20251116_095531000_iOS.webp" alt="img-story-2-2" viewOrigin={true} />
                     </div>
                     <div className='img-story-2-3'>
-                        <LazyImage src="/imgs/prewedding/2.webp" alt="img-story-2-3" />
+                        <LazyImage src="/imgs/prewedding/2.webp" alt="img-story-2-3" viewOrigin={true} />
                     </div>
                 </div>
             </div>
 
             <div className='story-3'>
                 <div className='img-story-3-1'>
-                    <LazyImage src="/imgs/prewedding/20260521_094809620_iOS.webp" alt="img-story-3-1" />
+                    <LazyImage src="/imgs/prewedding/20260521_094809620_iOS.webp" alt="img-story-3-1" viewOrigin={true} />
                 </div>
                 <div className='img-story-3-2'>
-                    <LazyImage src="/imgs/prewedding/1.webp" alt="img-story-3-2" />
+                    <LazyImage src="/imgs/prewedding/1.webp" alt="img-story-3-2" viewOrigin={true} />
                 </div>
             </div>
 
@@ -240,52 +241,52 @@ function StorySection() {
 
             <div className='story-3_1'>
                 <div className='img-story-3_1-1'>
-                    <LazyImage src="/imgs/prewedding/1 2.webp" alt="img-story-3_1-1" />
+                    <LazyImage src="/imgs/prewedding/1 2.webp" alt="img-story-3_1-1" viewOrigin={true} />
                 </div>
             </div>
 
             <div className='story-4'>
                 <div className='story-half'>
                     <div className='img-story-4-1'>
-                        <LazyImage src="/imgs/prewedding/20231228_001101510_iOS.webp" alt="img-story-4-1" />
+                        <LazyImage src="/imgs/prewedding/20231228_001101510_iOS.webp" alt="img-story-4-1" viewOrigin={true} />
                     </div>
                     <div className='img-story-4-2'>
-                        <LazyImage src="/imgs/prewedding/20261209_083826000_iOS.webp" alt="img-story-4-2" />
+                        <LazyImage src="/imgs/prewedding/20261209_083826000_iOS.webp" alt="img-story-4-2" viewOrigin={true} />
                     </div>
                     <div className='img-story-4-5'>
-                        <LazyImage src="/imgs/prewedding/The Beginning.webp" alt="img-story-4-5" />
+                        <LazyImage src="/imgs/prewedding/The Beginning.webp" alt="img-story-4-5" viewOrigin={true} />
                     </div>
                 </div>
                 <div className='story-half'>
                     <div className='img-story-4-3'>
-                        <LazyImage src="/imgs/prewedding/20261207_050458000_iOS.webp" alt="img-story-4-3" />
+                        <LazyImage src="/imgs/prewedding/20261207_050458000_iOS.webp" alt="img-story-4-3" viewOrigin={true} />
                     </div>
                     <div className='img-story-4-4'>
-                        <LazyImage src="/imgs/prewedding/20261207_040108000_iOS 1.webp" alt="img-story-4-4" />
+                        <LazyImage src="/imgs/prewedding/20261207_040108000_iOS 1.webp" alt="img-story-4-4" viewOrigin={true} />
                     </div>
                 </div>
             </div>
 
             <div className='story-4_1'>
                 <div className='img-story-4_1-1'>
-                    <LazyImage src="/imgs/prewedding/d_.webp" alt="img-story-4_1-1" />
+                    <LazyImage src="/imgs/prewedding/d_.webp" alt="img-story-4_1-1" viewOrigin={true} />
                 </div>
             </div>
 
             <div className='story-5'>
                 <div className='img-story-5-1 story-half'>
-                    <LazyImage src="/imgs/prewedding/20261206_154037000_iOS.webp" alt="img-story-5-1" />
+                    <LazyImage src="/imgs/prewedding/20261206_154037000_iOS.webp" alt="img-story-5-1" viewOrigin={true} />
                 </div>
                 <div className='img-story-5-2 story-half'>
-                    <LazyImage src="/imgs/prewedding/DSC_1436_(2).webp" alt="img-story-5-2" />
+                    <LazyImage src="/imgs/prewedding/DSC_1436_(2).webp" alt="img-story-5-2" viewOrigin={true} />
                 </div>
             </div>
             <div className='story-6'>
                 <div className='img-story-6-1 story-half'>
-                    <LazyImage src="/imgs/prewedding/DSC_9738_(2).webp" alt="img-story-6-1" />
+                    <LazyImage src="/imgs/prewedding/DSC_9738_(2).webp" alt="img-story-6-1" viewOrigin={true} />
                 </div>
                 <div className='img-story-6-2 story-half'>
-                    <LazyImage src="/imgs/prewedding/DSC_9811_(2).webp" alt="img-story-6-2" />
+                    <LazyImage src="/imgs/prewedding/DSC_9811_(2).webp" alt="img-story-6-2" viewOrigin={true} />
                 </div>
             </div>
         </section>

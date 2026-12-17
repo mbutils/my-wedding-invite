@@ -16,8 +16,6 @@ const images = [
 ]
 
 function FilmStrip({classname = ""}) {
-    const filmImages = [...images, ...images];
-
     const containerRef = useRef(null);
     const trackRef = useRef(null);
     const groupRef = useRef(null);
