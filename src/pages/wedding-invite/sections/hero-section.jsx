@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 import gsap from 'gsap'
 import "../../../styles/pages/wedding-invite/sections/hero.css";
-import { renderTextElement } from '../../../utils/WeddingUtils';
 import LazyImage from '../../ui/ui-elements/lazy-image';
 
 function HeroSection() {
@@ -96,7 +95,7 @@ function HeroSection() {
     return (
         <section className="section-hero">
             <div className='bg-img'>
-                <LazyImage src="/imgs/prewedding/DSC_9362_(2).webp"
+                <LazyImage src="/imgs/prewedding/DSC_9362_(2).jpg"
                     priority={true}
                 />
                 <div className='bg-date'>
