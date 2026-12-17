@@ -1,7 +1,7 @@
 import HeroSection from "./sections/hero-section";
 import "../../styles/pages/wedding-invite/index.css";
 import InvitationSection from "./sections/invitation-section";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import StorySection from "./sections/story-section";
 import { FloatButton } from "antd";
 import { SkinFilled } from "@ant-design/icons";
@@ -33,6 +33,9 @@ function WeddingInvitePage() {
     useEffect(() => {
         init();
     },[]);
+    useLayoutEffect(() => {
+        playAudio();
+    }, []);
 
     useEffect(() => {
         const timer = setTimeout(() => {
@@ -62,7 +65,6 @@ function WeddingInvitePage() {
         console.log('id', id, guest);
         setGuestInfo(guest);
         changeTheme(guest?.relationship === 1 ? themes[hashString(guest.name)] : themes[3]);
-        playAudio();
     }
 
     function playAudio() {
@@ -74,6 +76,8 @@ function WeddingInvitePage() {
         audio.loop = true;
 
         audio.src = guestInfo?.relationship === 1 ? weddingMusic1 : weddingMusic2;
+        console.log("music",audio.src);
+        
         audio.load();
 
         audio.play()
@@ -84,14 +88,6 @@ function WeddingInvitePage() {
             });
     }
 
-    const sectionsOrder = [
-        <HeroSection />,
-        <HeroNameSection guestInfo={guestInfo} />,
-        <InvitationSection guestInfo={guestInfo} />,
-        <TimelineSection guestInfo={guestInfo} />,
-        <StorySection />,
-        <RsvpSection guestInfo={guestInfo} />,
-    ]
     const sections = [
         HeroSection,
         HeroNameSection,
