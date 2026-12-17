@@ -38,9 +38,14 @@
 
 .rsvp-message-detail .ant-drawer-body {
     font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
 }
 .rsvp-message-detail .message-detail-container {
     max-height: 90%;
+    max-width: 500px;
     overflow-y: auto;
 }
 

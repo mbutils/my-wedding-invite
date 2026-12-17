@@ -19,7 +19,7 @@ function RsvpDetail(props) {
                 <div className="message-detail-container ff-roycou-sef">
                     {data?.wish_message}
                 </div>
-                <div className="form-row mt-2">
+                <div className="form-row">
                     <Button type="primary" onClick={onClose} className="form-btn-row">Đóng</Button>
                 </div>
             </Drawer>
