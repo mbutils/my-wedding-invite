@@ -17,6 +17,7 @@ function RsvpSection(props) {
     const [numAttend, setNumAttend] = useState(1);
     const [openQR, setOpenQR] = useState(false);
     const [openThank, setOpenThank] = useState(false);
+    const [loading, setLoading] = useState(false);
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -87,14 +88,15 @@ function RsvpSection(props) {
             num_attend: numAttend,
             wish_message: wishMessage,
         }
-        
+        setLoading(true);
         try {
             const rsvpId = await RsvpService.insertRsvp(req);
+            setLoading(false);
             if (rsvpId) {
                 setOpenThank(true);
             }
         } catch(er) {
-            
+            setLoading(false);
         }
     }
 
@@ -150,7 +152,7 @@ function RsvpSection(props) {
                     />
                 </div>
                 <div className='rsvp-group rsvp-btn'>
-                    <Button type='primary' onClick={confirm}>Xác nhận</Button>
+                    <Button type='primary' onClick={confirm} loading={loading}>Xác nhận</Button>
                 </div>
             </div>
             <div className='gift-content' onClick={() => setOpenQR(true)}>
