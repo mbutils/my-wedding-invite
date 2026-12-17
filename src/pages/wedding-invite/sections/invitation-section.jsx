@@ -43,8 +43,8 @@ function InvitationSection(props) {
                 UIUtils.toDefault('.section-invitation', 70)
             )
 
-            var scrollY = ['.welcome','.attend',
-                 '.address', '.family-address', '.address-family',
+            var scrollY = ['.welcome',
+                '.address-family',
                 '.program-time'
             ];
             scrollY.forEach(ref => {
