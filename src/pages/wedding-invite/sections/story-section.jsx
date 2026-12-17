@@ -83,7 +83,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
                 )
             })
             var story2b = [
@@ -97,7 +97,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
                 )
             })
             var story2c = [
@@ -110,7 +110,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                    toVisible(ref, 60, +(Math.random() * 1).toFixed(1) + 2, 1)
                 )
             })
 
@@ -121,7 +121,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-3_1', 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                toDefault('.story-3_1', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
             )
             gsap.fromTo('.story-txt-3',
                 // from
@@ -130,7 +130,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-txt-3', 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                toDefault('.story-txt-3', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
             )
             gsap.fromTo('.story-4_1',
                 // from
@@ -139,7 +139,7 @@ function StorySection() {
                     opacity: 0,
                 },
                 // to
-                toDefault('.story-4_1', 60, +(Math.random() * 1).toFixed(1) + 2, 2)
+                toDefault('.story-4_1', 60, +(Math.random() * 1).toFixed(1) + 2, 1)
             )
 
             var story5 = [
@@ -153,7 +153,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 1)
                 )
             })
             var story6 = [
@@ -167,7 +167,7 @@ function StorySection() {
                         opacity: 0,
                     },
                     // to
-                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 2)
+                    toDefault(ref, 60, +(Math.random() * 1).toFixed(1) + 3, 1)
                 )
             })
         })
