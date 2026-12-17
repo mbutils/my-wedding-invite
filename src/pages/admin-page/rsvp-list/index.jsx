@@ -2,7 +2,7 @@ import { Button, Input, Segmented, Spin } from "antd"
 import { useEffect, useState } from "react";
 import RsvpInfo from "./rsvp-info";
 import "../../../styles/pages/admin-page/rsvp-list.css";
-import { LeftOutlined, RightOutlined } from "@ant-design/icons";
+import { LeftOutlined, ReloadOutlined, RightOutlined } from "@ant-design/icons";
 import RsvpListService from "../../../services/rsvpListService";
 import RsvpDetail from "./rsvp-detail";
 
@@ -12,6 +12,7 @@ function RsvpList() {
     const [rsvpData, setRsvpData] = useState([]);
     const [showDetail, setShowDetail] = useState(false);
     const [dataDetail, setDataDetail] = useState(null);
+    const [overviewData, setOverviewData] = useState({});
     const [searchName, setSearchName] = useState(null);
     const [searchInfo, setSearchInfo] = useState({
         name: null,
@@ -39,8 +40,8 @@ function RsvpList() {
             totalPage: Math.ceil(res.total_record/searchInfo.pageSize),
         });
 
-        // const resOvv = await RsvpListService.guestOverview();
-        // setOverviewData(resOvv);
+        const resOvv = await RsvpListService.rsvpOverview();
+        setOverviewData(resOvv);
     }
 
     useEffect(() => {
@@ -83,6 +84,28 @@ function RsvpList() {
         <>
             <Spin spinning={loading}>
                 <div className="rsvp-list-container">
+                    <div className="rsvp-overview">
+                        <div className="rsvp-title">
+                            Xác nhận tham dự của khách
+                        </div>
+                        <div className="two-sides">
+                            <div className="title">
+                                <div className="item">Số người tham dự:</div>
+                                <div className="item">Số phản hồi:</div>
+                            </div>
+                            <div className="bride">
+                                <div className="attend">{overviewData.bride_attend || "N/A"}</div>
+                                <div className="response">{overviewData.bride_response || "N/A"}</div>
+                                <div className="name">NHÀ GÁI</div>
+                            </div>
+                            <div className="groom">
+                                <div className="attend">{overviewData.groom_attend || "N/A"}</div>
+                                <div className="response">{overviewData.groom_response || "N/A"}</div>
+                                <div className="name">NHÀ TRAI</div>
+                            </div>
+                        </div>
+                    </div>
+
                     <div className="menu-filter mt-3 mb-2">
                         <Segmented
                             options={menuFilterOp}
@@ -97,6 +120,9 @@ function RsvpList() {
                             className="me-2"
                             onChange={onSearch}
                         />
+                        <Button icon={<ReloadOutlined />} loading={loading} onClick={reload} type="primary">
+                            Reload
+                        </Button>
                     </div>
                     <div className="rsvp-list mt-3">
                         {rsvpData?.data?.map((g, ind) => (
