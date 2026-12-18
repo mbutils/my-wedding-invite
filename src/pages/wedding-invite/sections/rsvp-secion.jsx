@@ -20,6 +20,9 @@ function RsvpSection(props) {
     const [openThank, setOpenThank] = useState(false);
     const [loading, setLoading] = useState(false);
 
+    useEffect(() => {
+        setGuestOf(guestInfo?.relationship || 1);
+    }, [guestInfo]);
 
     useEffect(() => {
         const ctx = gsap.context(() => {
