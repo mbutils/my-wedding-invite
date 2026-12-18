@@ -56,8 +56,17 @@ function WeddingInvitePage() {
 
     async function init() {
         const id = searchParams.get('id');
+        const defaultId = searchParams.get('default');
         if (!id) {
-            changeTheme(themes[3]);
+            if (defaultId) {
+                setGuestInfo({
+                    ...guestInfo,
+                    relationship: 1
+                });
+                changeTheme(themes[Math.floor(Math.random() * 4)]);
+            } else {
+                changeTheme(themes[3]);
+            }
             return;
         }
 
